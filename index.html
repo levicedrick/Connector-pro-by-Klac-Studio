@@ -1,0 +1,2162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Universal bilingual scientific writing connectors reference card for researchers — English, French, Spanish. 10 categories, 10 domains, 130+ expressions.">
+<meta name="author" content="klac studio by Cedrick Komenan">
+<meta name="google" content="notranslate">
+<meta name="keywords" content="scientific writing, connectors, logical flow, academic writing, research, biology, chemistry, medicine, food science">
+<title>Scientific Connectors Pro — Universal Reference Card for Researchers</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   CSS VARIABLES — LIGHT & DARK THEMES
+═══════════════════════════════════════════ */
+:root {
+  --bg:      #f5f2ec; --paper: #fdfcf8; --ink: #1a1208;
+  --ink2:    #3e3220; --ink3: #7a6e58;  --rule: #d8ceb8;
+  --shadow:  rgba(26,18,8,0.10);
+  --toast-bg:#1a1208; --toast-txt:white;
+  /* Categories */
+  --add:#1a4a7a;    --add-l:#ebf2fa;
+  --contra:#7a1a1a; --contra-l:#faeaea;
+  --cause:#1a5530;  --cause-l:#eaf5ee;
+  --time:#4a2080;   --time-l:#f2eafa;
+  --illust:#7a4a10; --illust-l:#faf2e4;
+  --conclu:#1a5a58; --conclu-l:#e4f5f4;
+  --restr:#584a10;  --restr-l:#f5f0e0;
+  --emph:#6a1a58;   --emph-l:#faeaf8;
+  --comp:#205050;   --comp-l:#e4f0f0;
+  --hyp:#502010;    --hyp-l:#f8ece4;
+  --verb:#1a3060;   --verb-l:#e8eef8;
+  --imrad:#304010;  --imrad-l:#ecf5e0;
+  --modal:#603010;  --modal-l:#f8ede0;
+  --review:#105050; --review-l:#e0f5f5;
+  --error:#801010;  --error-l:#fdf0f0;
+  --faux:#5a3080;   --faux-l:#f0eafa;
+  /* Domains */
+  --bio:#1a6a2a; --chem:#1a3a7a; --phys:#6a1a1a;
+  --med:#5a1060; --env:#2a5a10;  --mat:#104060;
+  --food:#7a4a00; --eng:#302060; --neuro:#601040; --astro:#101050;
+}
+[data-theme="dark"] {
+  --bg:#14100a; --paper:#1e1810; --ink:#f0e8d8;
+  --ink2:#c8b898; --ink3:#8a7a60; --rule:#3a3020;
+  --shadow:rgba(0,0,0,0.4);
+  --toast-bg:#f0e8d8; --toast-txt:#14100a;
+}
+[data-theme="dark"] .conn-card { background: #221e14; }
+[data-theme="dark"] .cat-head  { filter: brightness(0.7); }
+[data-theme="dark"] .controls  { background:#1e1810; border-color:#3a3020; }
+[data-theme="dark"] .domain-bar{ background:#1a160e; border-color:#3a3020; }
+[data-theme="dark"] .nav-bar   { background:#1e1810; }
+[data-theme="dark"] .hdr-stats .stat-item { border-color:#3a3020; }
+[data-theme="dark"] .avoid-section { background:#1e1208; }
+[data-theme="dark"] .phrase-card { background:#1e1810; }
+[data-theme="dark"] .matrix-wrap { background:#1e1810; }
+[data-theme="dark"] .dt tr:nth-child(even) td { background:rgba(255,255,255,0.03); }
+[data-theme="dark"] .alt-chip { background:#2a2418; border-color:#3a3020; color:#c8b898; }
+[data-theme="dark"] .conn-main .fr-trans { background:rgba(255,255,255,0.05); }
+[data-theme="dark"] .freq-stars { opacity:0.9; }
+/* ═══════════════════════════════ BASE ═══════════════════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.7;transition:background .25s,color .25s;}
+/* ═══ HEADER ═══ */
+.hdr{background:var(--ink);color:white;padding:44px 64px 36px;position:relative;overflow:hidden;}
+.hdr::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent,transparent 30px,rgba(255,255,255,0.012) 30px,rgba(255,255,255,0.012) 31px);}
+.hdr::after{content:'WRITE';position:absolute;right:36px;top:50%;transform:translateY(-50%);font-family:'Playfair Display',serif;font-size:130px;font-weight:700;color:rgba(255,255,255,0.04);line-height:1;pointer-events:none;}
+.htag{display:inline-block;border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.55);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;padding:3px 12px;margin-bottom:14px;text-transform:uppercase;position:relative;}
+.hdr h1{font-family:'Playfair Display',serif;font-size:38px;font-weight:700;line-height:1.15;max-width:700px;position:relative;}
+.hdr h1 em{color:#f5c840;font-style:italic;}
+.hdr-sub{margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(255,255,255,0.35);letter-spacing:1px;position:relative;}
+.hdr-stats{display:flex;gap:0;margin-top:20px;position:relative;flex-wrap:wrap;}
+.stat-item{text-align:center;padding:10px 24px;border-right:1px solid rgba(255,255,255,0.1);}
+.stat-item:last-child{border-right:none;}
+.stat-num{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:#f5c840;line-height:1;}
+.stat-lbl{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:rgba(255,255,255,0.4);text-transform:uppercase;margin-top:2px;}
+/* ═══ CITATION BADGE ═══ */
+.cite-strip{background:#1e1a12;padding:8px 64px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid #3a3020;}
+.cite-label{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:#8a7a60;text-transform:uppercase;white-space:nowrap;}
+.cite-text{font-family:'JetBrains Mono',monospace;font-size:10px;color:#c8b070;flex:1;}
+.cite-copy-btn{font-family:'JetBrains Mono',monospace;font-size:9px;padding:3px 10px;border:1px solid #c8b070;border-radius:2px;color:#c8b070;background:none;cursor:pointer;white-space:nowrap;transition:all .15s;}
+.cite-copy-btn:hover{background:#c8b070;color:#14100a;}
+/* ═══ CONTROLS BAR ═══ */
+.controls{background:#eceae0;border-bottom:1px solid var(--rule);padding:12px 64px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:200;box-shadow:0 2px 8px var(--shadow);}
+.search-box{display:flex;align-items:center;gap:8px;flex:1;min-width:180px;max-width:340px;}
+.search-box input{flex:1;padding:8px 13px;border:1.5px solid var(--rule);border-radius:4px;background:var(--paper);font-family:'Inter',sans-serif;font-size:13px;color:var(--ink);outline:none;transition:border .15s;}
+.search-box input:focus{border-color:var(--add);}
+.search-lbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--ink3);letter-spacing:1px;white-space:nowrap;}
+.result-count{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--add);min-width:70px;}
+.ctrl-divider{width:1px;height:26px;background:var(--rule);}
+.ctrl-btn{padding:6px 13px;border:1.5px solid var(--rule);border-radius:3px;cursor:pointer;font-size:12px;font-weight:500;background:var(--paper);color:var(--ink);transition:all .15s;white-space:nowrap;}
+.ctrl-btn:hover{background:var(--bg);}
+.ctrl-btn.active{background:var(--ink);color:white;border-color:var(--ink);}
+.bilingual-badge{display:flex;align-items:center;gap:5px;}
+.bl-tag{font-family:'JetBrains Mono',monospace;font-size:9.5px;padding:3px 8px;border-radius:3px;color:white;white-space:nowrap;}
+/* ═══ DOMAIN BAR ═══ */
+.domain-bar{background:#f0ede4;border-bottom:1px solid var(--rule);padding:9px 64px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
+.domain-lbl{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--ink3);text-transform:uppercase;margin-right:4px;white-space:nowrap;}
+.dpill{padding:4px 11px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer;border:1.5px solid;transition:all .15s;white-space:nowrap;opacity:0.72;}
+.dpill.active{opacity:1;color:white!important;border-color:transparent!important;}
+.dpill:hover{opacity:1;}
+/* ═══ NAV BAR ═══ */
+.nav-bar{background:#e8e4d8;border-bottom:1px solid var(--rule);padding:9px 64px;display:flex;flex-wrap:wrap;gap:6px;}
+.npill{padding:4px 12px;border-radius:20px;font-size:11.5px;font-weight:500;cursor:pointer;border:1.5px solid;transition:all .15s;white-space:nowrap;}
+.npill:hover{filter:brightness(0.93);}
+/* ═══ MAIN WRAP ═══ */
+.wrap{max-width:1260px;margin:0 auto;padding:40px 64px 72px;display:flex;flex-direction:column;gap:28px;}
+/* ═══ CATEGORY BLOCK ═══ */
+.cat-block{border-radius:5px;overflow:hidden;border:1px solid;transition:box-shadow .2s;}
+.cat-block:hover{box-shadow:0 4px 18px var(--shadow);}
+.cat-head{padding:14px 20px;display:flex;align-items:center;gap:12px;cursor:pointer;user-select:none;}
+.cat-icon{font-size:20px;flex-shrink:0;}
+.cat-title{font-family:'Playfair Display',serif;font-size:19px;font-weight:600;flex:1;}
+.cat-meta{display:flex;align-items:center;gap:8px;margin-left:auto;}
+.cat-count{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;padding:2px 9px;border-radius:12px;opacity:0.8;}
+.cat-arrow{font-size:12px;transition:transform .2s;opacity:0.6;}
+.cat-arrow.open{transform:rotate(90deg);}
+.cat-body{padding:0 20px 18px;display:none;}
+.cat-body.open{display:block;}
+/* ═══ CONNECTOR GRID ═══ */
+.conn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:13px;margin-top:13px;}
+/* ═══ CONNECTOR CARD ═══ */
+.conn-card{border:1px solid var(--rule);border-radius:4px;background:var(--paper);padding:14px 15px;position:relative;transition:transform .12s,box-shadow .12s;}
+.conn-card:hover{transform:translateY(-2px);box-shadow:0 5px 16px var(--shadow);}
+.conn-card.hidden{display:none;}
+/* ═══ COPY BUTTON ═══ */
+.copy-btn{position:absolute;top:9px;right:9px;background:none;border:1px solid var(--rule);border-radius:3px;padding:2px 7px;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--ink3);cursor:pointer;transition:all .15s;z-index:1;}
+.copy-btn:hover{background:var(--ink);color:white;border-color:var(--ink);}
+.copy-btn.copied{background:var(--cause);color:white;border-color:var(--cause);}
+/* ═══ FREQUENCY STARS ═══ */
+.freq-stars{display:flex;align-items:center;gap:2px;margin-bottom:5px;}
+.freq-star{font-size:10px;line-height:1;}
+.freq-star.filled{color:#f5c840;}
+.freq-star.empty{color:var(--rule);}
+.freq-label{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:1px;color:var(--ink3);margin-left:5px;text-transform:uppercase;}
+/* ═══ CONN MAIN BILINGUAL ═══ */
+.conn-main{font-family:'Playfair Display',serif;font-size:16.5px;font-weight:600;margin-bottom:4px;line-height:1.35;padding-top:2px;}
+.conn-main .en{display:block;color:inherit;}
+.conn-main .fr-trans{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:400;font-style:normal;color:var(--ink3);margin-top:3px;padding:2px 7px;background:rgba(0,0,0,0.033);border-radius:3px;border-left:2px solid currentColor;letter-spacing:0.3px;}
+.conn-main .es-trans{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:400;font-style:normal;color:var(--ink3);margin-top:2px;padding:2px 7px;background:rgba(0,0,0,0.022);border-radius:3px;border-left:2px solid #c8a000;letter-spacing:0.3px;}
+/* ═══ REGISTER TAG ═══ */
+.conn-register{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;padding:2px 6px;border-radius:2px;text-transform:uppercase;display:inline-block;margin-bottom:4px;}
+.reg-high{background:rgba(26,26,26,0.07);color:var(--ink2);}
+.reg-mid {background:rgba(90,90,90,0.07);color:var(--ink3);}
+.reg-form{background:rgba(26,56,112,0.08);color:var(--add);}
+/* ═══ ALT CHIPS ═══ */
+.conn-alts{font-size:12px;color:var(--ink3);margin-bottom:8px;line-height:1.8;}
+.alt-chip{position:relative;display:inline-block;background:var(--bg);border:1px solid var(--rule);border-radius:2px;padding:1px 7px;margin:2px 2px 0 0;font-family:'JetBrains Mono',monospace;font-size:9.5px;cursor:default;}
+.alt-chip[data-fr]::after{content:'🇫🇷 'attr(data-fr);position:absolute;bottom:calc(100% + 5px);left:50%;transform:translateX(-50%);background:var(--ink);color:white;font-family:'JetBrains Mono',monospace;font-size:9px;padding:4px 9px;border-radius:3px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s;z-index:999;}
+.alt-chip[data-fr]::before{content:'';position:absolute;bottom:calc(100% + 1px);left:50%;transform:translateX(-50%);border:4px solid transparent;border-top-color:var(--ink);pointer-events:none;opacity:0;transition:opacity .15s;z-index:999;}
+.alt-chip[data-fr]:hover::after,.alt-chip[data-fr]:hover::before{opacity:1;}
+/* ═══ EXAMPLES ═══ */
+.examples-wrap{margin-top:9px;display:flex;flex-direction:column;gap:6px;}
+.ex-item{border-left:3px solid;padding:7px 11px;border-radius:0 3px 3px 0;font-size:12.5px;font-family:'Playfair Display',serif;font-style:italic;color:var(--ink2);line-height:1.65;}
+.ex-item strong{font-style:normal;font-size:12.5px;}
+.ex-domain-tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1px;padding:1px 7px;border-radius:2px;margin-bottom:4px;text-transform:uppercase;font-weight:600;font-style:normal;}
+.conn-tip{font-size:11px;color:var(--ink3);margin-top:7px;padding-top:7px;border-top:1px dashed var(--rule);line-height:1.5;}
+.conn-tip::before{content:'💡 ';}
+/* ═══ AVOIDANCE GRID ═══ */
+.avoid-section{background:#fffaf5;border:1.5px dashed #c06020;border-radius:4px;padding:13px 16px;margin-top:13px;}
+.avoid-title{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#c06020;text-transform:uppercase;font-weight:700;margin-bottom:9px;}
+.avoid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;}
+.avoid-item{padding:8px 11px;border-radius:3px;font-size:12.5px;line-height:1.6;}
+.avoid-bad{background:#fdecea;border-left:3px solid #c02020;color:#600a0a;}
+.avoid-good{background:#eaf5ee;border-left:3px solid #1a5530;color:#0a2a12;}
+.avoid-arrow{color:#1a5530;font-size:13px;margin:0 4px;}
+/* ═══ SECTION HEAD ═══ */
+.sh{border-bottom:2.5px solid var(--ink);padding-bottom:8px;margin-bottom:20px;display:flex;align-items:baseline;gap:13px;}
+.sh-tag{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;color:#7a4a10;text-transform:uppercase;}
+.sh-title{font-family:'Playfair Display',serif;font-size:25px;font-weight:700;}
+/* ═══ VERB TABLE ═══ */
+.verb-table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:12px;}
+.verb-table th{background:var(--ink);color:white;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;padding:9px 12px;text-align:left;}
+.verb-table td{padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:middle;}
+.verb-table tr:nth-child(even) td{background:rgba(216,206,184,0.12);}
+.verb-table tr:hover td{background:rgba(26,74,122,0.05);}
+.prob-bar{display:inline-flex;gap:2px;align-items:center;}
+.prob-dot{width:10px;height:10px;border-radius:50%;}
+/* ═══ IMRAD TABS ═══ */
+.imrad-tabs{display:flex;gap:0;margin-bottom:16px;border-bottom:2px solid var(--rule);}
+.imrad-tab{padding:9px 18px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .15s;color:var(--ink3);}
+.imrad-tab.active{color:var(--imrad);border-bottom-color:var(--imrad);font-weight:700;}
+.imrad-tab:hover:not(.active){color:var(--ink2);}
+.imrad-panel{display:none;}.imrad-panel.active{display:block;}
+.imrad-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;}
+.imrad-card{background:var(--paper);border:1px solid var(--rule);border-left:4px solid;border-radius:0 4px 4px 0;padding:12px 14px;}
+.imrad-card h4{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;}
+.imrad-phrase{font-family:'Playfair Display',serif;font-size:13px;font-style:italic;color:var(--ink2);margin-bottom:4px;padding:3px 0;}
+.imrad-fr{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--ink3);}
+/* ═══ MODAL TABLE ═══ */
+.modal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:12px;}
+.modal-card{background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:12px 14px;}
+.modal-level{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:2px 8px;border-radius:2px;margin-bottom:8px;display:inline-block;}
+.modal-expr{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:3px;}
+.modal-fr{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--ink3);margin-bottom:6px;}
+.modal-use{font-size:12px;color:var(--ink2);}
+.confidence-bar{height:5px;border-radius:3px;margin:6px 0;background:var(--rule);overflow:hidden;}
+.confidence-fill{height:100%;border-radius:3px;}
+/* ═══ REVIEWER SECTION ═══ */
+.reviewer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;margin-top:12px;}
+.rev-card{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--review);border-radius:0 4px 4px 0;padding:13px 15px;position:relative;}
+.rev-situation{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--review);margin-bottom:6px;}
+.rev-phrase{font-family:'Playfair Display',serif;font-size:13.5px;font-style:italic;color:var(--ink2);line-height:1.7;margin-bottom:5px;}
+.rev-fr{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--ink3);}
+/* ═══ FAUX AMIS ═══ */
+.faux-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px;margin-top:12px;}
+.faux-card{background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:12px 14px;}
+.faux-wrong{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:#a02020;margin-bottom:3px;display:flex;align-items:center;gap:6px;}
+.faux-right{font-size:12px;color:var(--cause);margin-bottom:4px;display:flex;align-items:flex-start;gap:6px;}
+.faux-note{font-size:11.5px;color:var(--ink3);border-top:1px dashed var(--rule);padding-top:5px;margin-top:5px;}
+/* ═══ ERRORS SECTION ═══ */
+.error-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px;margin-top:12px;}
+.error-card{background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:12px 14px;}
+.error-bad{font-family:'Playfair Display',serif;font-size:13px;color:#a02020;margin-bottom:4px;padding:4px 10px;background:#fdecea;border-radius:3px;border-left:3px solid #c02020;}
+.error-good{font-family:'Playfair Display',serif;font-size:13px;color:var(--cause);margin-bottom:4px;padding:4px 10px;background:#eaf5ee;border-radius:3px;border-left:3px solid var(--cause);}
+.error-why{font-size:11.5px;color:var(--ink3);margin-top:5px;}
+/* ═══ PHRASE BANK ═══ */
+.phrase-bank{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:11px;}
+.phrase-card{background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:13px 15px;border-left:4px solid;position:relative;}
+.phrase-label{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink3);margin-bottom:6px;}
+.phrase-text{font-family:'Playfair Display',serif;font-size:13.5px;color:var(--ink);line-height:1.7;}
+.phrase-copy-btn{position:absolute;top:10px;right:10px;background:none;border:1px solid var(--rule);border-radius:3px;padding:2px 7px;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--ink3);cursor:pointer;transition:all .15s;}
+.phrase-copy-btn:hover{background:var(--ink);color:white;border-color:var(--ink);}
+/* ═══ MATRIX ═══ */
+.matrix-wrap{background:var(--paper);border:1px solid var(--rule);border-radius:5px;overflow:hidden;box-shadow:2px 3px 0 var(--rule);}
+.dt{width:100%;border-collapse:collapse;font-size:12.5px;}
+.dt th{background:var(--ink);color:white;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;padding:9px 12px;text-align:left;}
+.dt td{padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.6;}
+.dt tr:nth-child(even) td{background:rgba(216,206,184,0.1);}
+.dt tr:hover td{background:rgba(26,74,122,0.04);}
+.dt em{font-style:italic;color:var(--add);}
+.dt .avoid{color:#a02020;font-family:'JetBrains Mono',monospace;font-size:11px;}
+/* ═══ TOAST NOTIFICATION ═══ */
+#toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--toast-bg);color:var(--toast-txt);padding:9px 20px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:12px;opacity:0;transition:all .25s;pointer-events:none;z-index:9999;}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+/* ═══ MARK ═══ */
+mark{background:#fde68a;color:var(--ink);border-radius:2px;padding:0 2px;}
+/* ═══ FOOTER ═══ */
+footer{background:var(--ink);color:rgba(245,242,236,0.45);padding:18px 64px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+/* ═══ PRINT ═══ */
+@media print{
+  .controls,.domain-bar,.nav-bar,.cite-strip,.copy-btn,.phrase-copy-btn{display:none!important;}
+  .cat-body{display:block!important;}
+  .conn-card{break-inside:avoid;page-break-inside:avoid;}
+  body{font-size:11px;}
+  .hdr::after{display:none;}
+}
+
+/* ═══ LANGUAGE TOGGLE BUTTONS ═══ */
+.lang-btn{
+  padding:5px 11px;border:1.5px solid var(--rule);border-radius:3px;
+  cursor:pointer;font-size:11px;font-weight:600;
+  background:var(--paper);color:var(--ink3);
+  font-family:'JetBrains Mono',monospace;
+  transition:all .15s;white-space:nowrap;letter-spacing:0.5px;
+}
+.lang-btn:hover{background:var(--bg);color:var(--ink);border-color:var(--ink3);}
+.lang-btn.active{background:var(--ink);color:white;border-color:var(--ink);}
+/* translation spans visibility — controlled by JS */
+.conn-main .fr-trans,
+.conn-main .es-trans{ transition:opacity .2s; }
+.hide-fr .fr-trans{ display:none; }
+.hide-es .es-trans{ display:none; }
+.hide-en .en{ display:none; }
+/* notranslate protection on key content */
+.conn-main, .alt-chip, .examples-wrap,
+.phrase-text, .imrad-phrase, .rev-phrase,
+.faux-wrong, .faux-right, .error-bad, .error-good { translate: no; }
+
+/* ═══ AUTHOR SIGNATURE ═══ */
+.author-stamp{
+  position:absolute;top:20px;right:64px;
+  display:flex;flex-direction:column;align-items:flex-end;gap:4px;
+  position:relative;text-align:right;margin-top:22px;
+  border-top:1px solid rgba(255,255,255,0.12);
+  padding-top:14px;
+}
+.author-logo{
+  font-family:'Playfair Display',serif;
+  font-size:20px;font-weight:700;
+  color:#f5c840;letter-spacing:1px;
+  display:flex;align-items:center;gap:8px;
+}
+.author-logo::before{
+  content:'';display:inline-block;
+  width:28px;height:28px;
+  background:linear-gradient(135deg,#f5c840,#e09010);
+  border-radius:6px;
+  flex-shrink:0;
+}
+.author-name{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;color:rgba(255,255,255,0.5);
+  letter-spacing:2px;text-transform:uppercase;
+}
+.author-role{
+  font-family:'JetBrains Mono',monospace;
+  font-size:9.5px;color:rgba(255,255,255,0.32);
+  letter-spacing:1px;
+}
+/* floating corner badge for visibility */
+.author-corner{
+  position:fixed;bottom:20px;right:20px;
+  background:var(--ink);color:white;
+  border:1px solid rgba(245,200,64,0.4);
+  border-radius:6px;padding:8px 14px;
+  font-family:'JetBrains Mono',monospace;font-size:10px;
+  display:flex;flex-direction:column;gap:2px;
+  z-index:500;box-shadow:0 4px 16px rgba(0,0,0,0.25);
+  transition:opacity .2s;opacity:0.85;
+  cursor:default;
+}
+.author-corner:hover{opacity:1;}
+.author-corner .ac-studio{color:#f5c840;font-weight:700;font-size:12px;letter-spacing:1px;}
+.author-corner .ac-name{color:rgba(255,255,255,0.65);font-size:10px;}
+.author-corner .ac-copy{color:rgba(255,255,255,0.35);font-size:9px;margin-top:2px;}
+@media print{
+  .author-corner{position:absolute!important;bottom:auto!important;right:auto!important;
+    top:10px;right:10px;border:1px solid #c8a030;box-shadow:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<div class="hdr">
+  <div class="htag">Universal Scientific Writing Reference · Open Educational Resource</div>
+  <h1>Scientific Connectors <em>Pro</em><br>The Complete Reference for Researchers</h1>
+  <p class="hdr-sub">English · Français · Español · 15 Categories · 10 Domains · 130+ Expressions · Copy-Paste Ready</p>
+  <div class="hdr-stats">
+    <div class="stat-item"><div class="stat-num">130+</div><div class="stat-lbl">Expressions</div></div>
+    <div class="stat-item"><div class="stat-num">15</div><div class="stat-lbl">Categories</div></div>
+    <div class="stat-item"><div class="stat-num">10</div><div class="stat-lbl">Domains</div></div>
+    <div class="stat-item"><div class="stat-num">3</div><div class="stat-lbl">Languages</div></div>
+    <div class="stat-item"><div class="stat-num">⭐</div><div class="stat-lbl">Frequency Ratings</div></div>
+  </div>
+  <!-- Author signature -->
+  <div class="author-stamp">
+    <div class="author-logo">klac studio</div>
+    <div class="author-name">by Cedrick Komenan</div>
+    <div class="author-role">Scientific Writing Resource · All rights reserved</div>
+  </div>
+</div>
+
+<!-- ═══ FLOATING AUTHOR CORNER BADGE ═══ -->
+<div class="author-corner" title="Created by klac studio">
+  <span class="ac-studio">klac studio</span>
+  <span class="ac-name">by Cedrick Komenan</span>
+  <span class="ac-copy">© Scientific Connectors Pro</span>
+</div>
+
+<!-- ═══ CITATION ═══ -->
+<div class="cite-strip">
+  <span class="cite-label">📚 Cite this resource :</span>
+  <span class="cite-text" id="citeText">Komenan C. (klac studio). Scientific Connectors Pro — Universal Reference Card for Researchers. Open Educational Resource. Available at: [URL]. Accessed: <span id="citeDate"></span></span>
+  <button class="cite-copy-btn" onclick="copyCitation()">Copy citation</button>
+</div>
+
+<!-- ═══ CONTROLS ═══ -->
+<div class="controls">
+  <div class="search-box">
+    <span class="search-lbl">🔍</span>
+    <input type="text" id="searchInput" placeholder="Search connector, function or keyword..." oninput="filterCards()">
+  </div>
+  <span id="resultCount" class="result-count"></span>
+  <div class="ctrl-divider"></div>
+  <div style="display:flex;gap:4px;align-items:center;flex-wrap:wrap;">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--ink3);text-transform:uppercase;white-space:nowrap;margin-right:2px;">Lang :</span>
+    <button class="lang-btn active" id="langAll" onclick="setLang('all')" title="Show all languages">🌐 ALL</button>
+    <button class="lang-btn" id="langEN" onclick="setLang('en')" title="English only">🇬🇧 EN</button>
+    <button class="lang-btn" id="langFR" onclick="setLang('fr')" title="Français seulement">🇫🇷 FR</button>
+    <button class="lang-btn" id="langES" onclick="setLang('es')" title="Solo español">🇪🇸 ES</button>
+  </div>
+  <div class="ctrl-divider"></div>
+  <button class="ctrl-btn" onclick="toggleAll()" id="expandBtn">⊕ Expand All</button>
+  <button class="ctrl-btn" onclick="toggleDark()" id="darkBtn">🌙 Dark Mode</button>
+  <button class="ctrl-btn" onclick="window.print()">🖨 Print / PDF</button>
+</div>
+
+<!-- ═══ DOMAIN FILTER ═══ -->
+<div class="domain-bar">
+  <span class="domain-lbl">Domain :</span>
+  <span class="dpill active" style="color:var(--ink2);border-color:var(--rule);background:white;" onclick="filterDomain('all',this)">All</span>
+  <span class="dpill" style="color:var(--bio);border-color:var(--bio);" onclick="filterDomain('bio',this)">🧬 Biology</span>
+  <span class="dpill" style="color:var(--chem);border-color:var(--chem);" onclick="filterDomain('chem',this)">⚗️ Chemistry</span>
+  <span class="dpill" style="color:var(--phys);border-color:var(--phys);" onclick="filterDomain('phys',this)">⚡ Physics</span>
+  <span class="dpill" style="color:var(--med);border-color:var(--med);" onclick="filterDomain('med',this)">🏥 Medicine</span>
+  <span class="dpill" style="color:var(--env);border-color:var(--env);" onclick="filterDomain('env',this)">🌿 Environment</span>
+  <span class="dpill" style="color:var(--mat);border-color:var(--mat);" onclick="filterDomain('mat',this)">🔬 Materials</span>
+  <span class="dpill" style="color:var(--food);border-color:var(--food);" onclick="filterDomain('food',this)">🌾 Food Science</span>
+  <span class="dpill" style="color:var(--eng);border-color:var(--eng);" onclick="filterDomain('eng',this)">⚙️ Engineering</span>
+  <span class="dpill" style="color:var(--neuro);border-color:var(--neuro);" onclick="filterDomain('neuro',this)">🧠 Neuroscience</span>
+  <span class="dpill" style="color:var(--astro);border-color:var(--astro);" onclick="filterDomain('astro',this)">🔭 Astrophysics</span>
+</div>
+
+<!-- ═══ NAV BAR ═══ -->
+<div class="nav-bar">
+  <span class="npill" style="background:#ebf2fa;color:#1a4a7a;border-color:#b0c8e8;" onclick="jumpTo('add')">➕ Addition</span>
+  <span class="npill" style="background:#faeaea;color:#7a1a1a;border-color:#e0b0b0;" onclick="jumpTo('contra')">⚡ Contrast</span>
+  <span class="npill" style="background:#eaf5ee;color:#1a5530;border-color:#a0d0b0;" onclick="jumpTo('cause')">🔗 Cause & Effect</span>
+  <span class="npill" style="background:#f2eafa;color:#4a2080;border-color:#c0a0d8;" onclick="jumpTo('time')">⏱ Sequence</span>
+  <span class="npill" style="background:#faf2e4;color:#7a4a10;border-color:#d4b070;" onclick="jumpTo('illust')">📌 Illustration</span>
+  <span class="npill" style="background:#e4f5f4;color:#1a5a58;border-color:#a0d0cc;" onclick="jumpTo('conclu')">✅ Conclusion</span>
+  <span class="npill" style="background:#f5f0e0;color:#584a10;border-color:#c8b870;" onclick="jumpTo('restr')">⚠️ Restriction</span>
+  <span class="npill" style="background:#faeaf8;color:#6a1a58;border-color:#c8a0c0;" onclick="jumpTo('emph')">💡 Emphasis</span>
+  <span class="npill" style="background:#e4f0f0;color:#205050;border-color:#90c0c0;" onclick="jumpTo('comp')">📊 Comparison</span>
+  <span class="npill" style="background:#f8ece4;color:#502010;border-color:#c89070;" onclick="jumpTo('hyp')">🧪 Hypothesis</span>
+  <span class="npill" style="background:#e8eef8;color:#1a3060;border-color:#90a8d0;" onclick="jumpTo('verbs')">🖊 Reporting Verbs</span>
+  <span class="npill" style="background:#ecf5e0;color:#304010;border-color:#a0c070;" onclick="jumpTo('imrad')">📋 IMRaD Phrases</span>
+  <span class="npill" style="background:#e0f5f5;color:#105050;border-color:#90c8c8;" onclick="jumpTo('review')">📝 Reviewer Replies</span>
+  <span class="npill" style="background:#f0eafa;color:#5a3080;border-color:#c0a0d8;" onclick="jumpTo('faux')">⚠ Faux Amis</span>
+  <span class="npill" style="background:#fdf0f0;color:#801010;border-color:#e0a0a0;" onclick="jumpTo('errors')">❌ Common Errors</span>
+  <span class="npill" style="background:#f8f4e8;color:#504010;border-color:#c8b870;" onclick="jumpTo('matrix')">🗂 Matrix</span>
+  <span class="npill" style="background:#f8f0e8;color:#504020;border-color:#c8b060;" onclick="jumpTo('bank')">📝 Phrase Bank</span>
+</div>
+
+<div class="wrap" id="mainWrap">
+
+<div class="cat-block" id="add" style="border-color:#1a4a7a;">
+  <div class="cat-head" style="background:#ebf2fa;" onclick="toggle(this)">
+    <span class="cat-icon">➕</span>
+    <span class="cat-title" style="color:#1a4a7a;">Addition — Adding Information</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#1a4a7a33;color:#1a4a7a;">6 expressions</span>
+      <span class="cat-arrow open" style="color:#1a4a7a;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    <div class="avoid-section">
+  <div class="avoid-title">❌ Overused — Replace these in formal writing</div>
+  <div class="avoid-grid">
+    <div class="avoid-item avoid-bad"><strong>✗ "In addition,"</strong> — mechanical, generic after 2nd use. Readers notice repetition.</div>
+    <div class="avoid-item avoid-bad"><strong>✗ "Also,"</strong> — too informal for academic prose. Reserve for bullet lists.</div>
+    <div class="avoid-item avoid-bad"><strong>✗ "Additionally,"</strong> — acceptable once, but replace for subsequent occurrences.</div>
+    <div class="avoid-item avoid-good">✓ Rotate between: <em>Furthermore · Alongside this · Notably · Concomitantly · In line with this</em></div>
+  </div>
+</div>
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #1a4a7a;" data-search="furthermore moreover addition beyond" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Furthermore,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a4a7a;" data-en="Furthermore," data-fr="De plus," data-es="Además,">
+          <span class="en">Furthermore,</span>
+          <span class="fr-trans">🇫🇷 De plus,</span>
+          <span class="es-trans">🇪🇸 Además,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="De plus,">Moreover,</span><span class="alt-chip" data-fr="Qui plus est,">What is more,</span><span class="alt-chip" data-fr="Au-delà de cela,">Beyond this,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a6a2a;" data-domain="bio">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#1a6a2a;">🧬 Biology</span><br>
+            "The enzyme activity increased at 37°C. <strong>Furthermore,</strong> Western blot analysis confirmed enhanced protein expression."
+          </div>
+          <div class="ex-item" style="border-color:#7a4a00;" data-domain="food">
+            <span class="ex-domain-tag" style="background:#faf2e4;color:#7a4a00;">🌾 Food Science</span><br>
+            "The FOP film showed a higher CI%. <strong>Furthermore,</strong> tensile strength improved significantly, suggesting synergistic reinforcement."
+          </div>
+        </div>
+        <div class="conn-tip">Use to introduce an argument of equal or greater weight than the previous one.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a4a7a;" data-search="alongside coupled together addition simultaneous" data-domains="bio chem mat food eng">
+        <button class="copy-btn" onclick="copyConnector(this,'Alongside this,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a4a7a;" data-en="Alongside this," data-fr="Parallèlement à cela," data-es="Además de esto,">
+          <span class="en">Alongside this,</span>
+          <span class="fr-trans">🇫🇷 Parallèlement à cela,</span>
+          <span class="es-trans">🇪🇸 Además de esto,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Couplé à cela,">Coupled with this,</span><span class="alt-chip" data-fr="Conjointement à,">Together with,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#104060;" data-domain="mat">
+            <span class="ex-domain-tag" style="background:#e4f0f0;color:#104060;">🔬 Materials</span><br>
+            "V-type complexes increased crystallinity. <strong>Alongside this,</strong> native cellulose from coconut powder contributed additional crystalline domains."
+          </div>
+        </div>
+        <div class="conn-tip">Suggests simultaneous or complementary phenomena occurring together.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a4a7a;" data-search="line consistent agreement reinforce addition confirm" data-domains="bio chem phys med env mat food">
+        <button class="copy-btn" onclick="copyConnector(this,'In line with this,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a4a7a;" data-en="In line with this," data-fr="En accord avec cela," data-es="En consonancia con esto,">
+          <span class="en">In line with this,</span>
+          <span class="fr-trans">🇫🇷 En accord avec cela,</span>
+          <span class="es-trans">🇪🇸 En consonancia con esto,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Cohérent avec cela,">Consistent with this,</span><span class="alt-chip" data-fr="En accord avec,">In agreement with,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a3a7a;" data-domain="chem">
+            <span class="ex-domain-tag" style="background:#ebf2fa;color:#1a3a7a;">⚗️ Chemistry</span><br>
+            "XRD showed new crystalline peaks. <strong>In line with this,</strong> DSC confirmed formation of new thermal transitions at 85°C."
+          </div>
+        </div>
+        <div class="conn-tip">Links two results that mutually confirm each other — ideal for cross-validating techniques.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a4a7a;" data-search="concomitantly simultaneously parallel addition" data-domains="bio chem mat food eng">
+        <button class="copy-btn" onclick="copyConnector(this,'Concomitantly,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-star empty">★</span><span class="freq-label">Common</span></div>
+        <span class="conn-register reg-high">Very formal</span>
+        <div class="conn-main" style="color:#1a4a7a;" data-en="Concomitantly," data-fr="Concomitamment," data-es="Concomitantemente,">
+          <span class="en">Concomitantly,</span>
+          <span class="fr-trans">🇫🇷 Concomitamment,</span>
+          <span class="es-trans">🇪🇸 Concomitantemente,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Simultanément,">Simultaneously,</span><span class="alt-chip" data-fr="En parallèle,">In parallel,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a6a2a;" data-domain="bio">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#1a6a2a;">🧬 Biology</span><br>
+            "<strong>Concomitantly,</strong> upregulation of HSP70 and activation of the NF-κB pathway were observed during the inflammatory response."
+          </div>
+        </div>
+        <div class="conn-tip">Use when two phenomena occur strictly simultaneously — avoids repeating 'at the same time'.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a4a7a;" data-search="notably remarkably particularly important addition" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Notably,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a4a7a;" data-en="Notably," data-fr="Notamment," data-es="Notablemente,">
+          <span class="en">Notably,</span>
+          <span class="fr-trans">🇫🇷 Notamment,</span>
+          <span class="es-trans">🇪🇸 Notablemente,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="De manière remarquable,">Remarkably,</span><span class="alt-chip" data-fr="Il est à noter que,">Of particular note,</span><span class="alt-chip" data-fr="Surtout,">Importantly,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#101050;" data-domain="astro">
+            <span class="ex-domain-tag" style="background:#e8e8f5;color:#101050;">🔭 Astrophysics</span><br>
+            "<strong>Notably,</strong> the gravitational wave signal persisted 0.2 s longer than predicted by the standard coalescence model."
+          </div>
+          <div class="ex-item" style="border-color:#601040;" data-domain="neuro">
+            <span class="ex-domain-tag" style="background:#f8e8f2;color:#601040;">🧠 Neuroscience</span><br>
+            "<strong>Notably,</strong> hippocampal volume was reduced by 18% in early-onset Alzheimer's vs 4% in age-matched controls."
+          </div>
+        </div>
+        <div class="conn-tip">Highlights a particularly significant result — use max 2× per paper for full impact.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a4a7a;" data-search="supported reinforced corroborated addition evidence proof" data-domains="bio chem phys med food mat">
+        <button class="copy-btn" onclick="copyConnector(this,'This is further supported by')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a4a7a;" data-en="This is further supported by" data-fr="Ceci est davantage étayé par" data-es="Esto se apoya además en">
+          <span class="en">This is further supported by</span>
+          <span class="fr-trans">🇫🇷 Ceci est davantage étayé par</span>
+          <span class="es-trans">🇪🇸 Esto se apoya además en</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci est renforcé par,">This is reinforced by,</span><span class="alt-chip" data-fr="Ceci est corroboré par,">This is corroborated by,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#6a1a1a;" data-domain="phys">
+            <span class="ex-domain-tag" style="background:#faeaea;color:#6a1a1a;">⚡ Physics</span><br>
+            "The model predicted a bandgap of 1.42 eV. <strong>This is further supported by</strong> UV-Vis spectroscopy showing an absorption edge at 870 nm."
+          </div>
+        </div>
+        <div class="conn-tip">Highly effective for connecting a claim to its experimental proof without 'in addition'.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="contra" style="border-color:#7a1a1a;">
+  <div class="cat-head" style="background:#faeaea;" onclick="toggle(this)">
+    <span class="cat-icon">⚡</span>
+    <span class="cat-title" style="color:#7a1a1a;">Contrast & Opposition</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#7a1a1a33;color:#7a1a1a;">5 expressions</span>
+      <span class="cat-arrow open" style="color:#7a1a1a;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #7a1a1a;" data-search="nevertheless nonetheless despite contrast however maintain" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Nevertheless,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a1a1a;" data-en="Nevertheless," data-fr="Néanmoins," data-es="Sin embargo,">
+          <span class="en">Nevertheless,</span>
+          <span class="fr-trans">🇫🇷 Néanmoins,</span>
+          <span class="es-trans">🇪🇸 Sin embargo,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Nonobstant,">Nonetheless,</span><span class="alt-chip" data-fr="Quoi qu'il en soit,">Even so,</span><span class="alt-chip" data-fr="Quoi qu'il en soit,">Be that as it may,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "CO₂ sequestration rates declined in years 3–5. <strong>Nevertheless,</strong> net carbon storage remained positive over the 10-year study period."
+          </div>
+          <div class="ex-item" style="border-color:#7a4a00;" data-domain="food">
+            <span class="ex-domain-tag" style="background:#faf2e4;color:#7a4a00;">🌾 Food Science</span><br>
+            "The peak at 14° was unusually low in Trial 5. <strong>Nevertheless,</strong> the peak at 17.5° remained stable, confirming partial crystallinity."
+          </div>
+        </div>
+        <div class="conn-tip">Maintains an argument despite a contradictory observation — does not negate the overall conclusion.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a1a1a;" data-search="contrast in contrast whereas as opposed contrary unlike compared" data-domains="bio chem phys med env mat food eng neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'In contrast to')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a1a1a;" data-en="In contrast to" data-fr="Contrairement à" data-es="En contraste con">
+          <span class="en">In contrast to</span>
+          <span class="fr-trans">🇫🇷 Contrairement à</span>
+          <span class="es-trans">🇪🇸 En contraste con</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Par opposition à,">As opposed to,</span><span class="alt-chip" data-fr="Contrairement à,">Contrary to,</span><span class="alt-chip" data-fr="À la différence de,">Unlike,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#601040;" data-domain="neuro">
+            <span class="ex-domain-tag" style="background:#f8e8f2;color:#601040;">🧠 Neuroscience</span><br>
+            "<strong>In contrast to</strong> the control group, treated patients exhibited significant synaptic density preservation in the prefrontal cortex."
+          </div>
+          <div class="ex-item" style="border-color:#104060;" data-domain="mat">
+            <span class="ex-domain-tag" style="background:#e4f0f0;color:#104060;">🔬 Materials</span><br>
+            "<strong>In contrast to</strong> amorphous composites, crystalline films displayed a 3.5× improvement in Young's modulus."
+          </div>
+        </div>
+        <div class="conn-tip">Direct comparison between two entities — the most common contrast formula in scientific discussion.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a1a1a;" data-search="conversely contrary opposite direction reverse" data-domains="bio phys med env mat food">
+        <button class="copy-btn" onclick="copyConnector(this,'Conversely,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a1a1a;" data-en="Conversely," data-fr="À l'inverse," data-es="Por el contrario,">
+          <span class="en">Conversely,</span>
+          <span class="fr-trans">🇫🇷 À l'inverse,</span>
+          <span class="es-trans">🇪🇸 Por el contrario,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Au contraire,">On the contrary,</span><span class="alt-chip" data-fr="Dans la direction opposée,">In the opposite direction,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#6a1a1a;" data-domain="phys">
+            <span class="ex-domain-tag" style="background:#faeaea;color:#6a1a1a;">⚡ Physics</span><br>
+            "At low temperatures, conductivity decreased exponentially. <strong>Conversely,</strong> above the critical temperature Tc, the sample became superconducting."
+          </div>
+        </div>
+        <div class="conn-tip">Indicates a strictly opposite direction — strong rhetorical contrast effect.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a1a1a;" data-search="despite notwithstanding spite contrast despite limitation" data-domains="bio med env food eng">
+        <button class="copy-btn" onclick="copyConnector(this,'Despite this,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a1a1a;" data-en="Despite this," data-fr="Malgré cela," data-es="A pesar de esto,">
+          <span class="en">Despite this,</span>
+          <span class="fr-trans">🇫🇷 Malgré cela,</span>
+          <span class="es-trans">🇪🇸 A pesar de esto,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Nonobstant cela,">Notwithstanding this,</span><span class="alt-chip" data-fr="En dépit de cela,">In spite of this,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#5a1060;" data-domain="med">
+            <span class="ex-domain-tag" style="background:#f5eafa;color:#5a1060;">🏥 Medicine</span><br>
+            "The sample size was limited to 45 patients. <strong>Despite this,</strong> the observed effect size (Cohen's d = 1.12) ensured adequate statistical power."
+          </div>
+        </div>
+        <div class="conn-tip">Acknowledges a limitation but maintains the validity of the conclusion.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a1a1a;" data-search="although while whereas even though contrast subordinate" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Although / While / Whereas')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-mid">Intermediate</span>
+        <div class="conn-main" style="color:#7a1a1a;" data-en="Although / While / Whereas" data-fr="Bien que / Alors que" data-es="Aunque / Mientras que">
+          <span class="en">Although / While / Whereas</span>
+          <span class="fr-trans">🇫🇷 Bien que / Alors que</span>
+          <span class="es-trans">🇪🇸 Aunque / Mientras que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Même si,">Even though,</span><span class="alt-chip" data-fr="Tandis que (UK),">Whilst (UK),</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "<strong>Although</strong> nitrogen deposition increased in industrial zones, biodiversity indices remained stable in adjacent protected areas."
+          </div>
+        </div>
+        <div class="conn-tip">Use as a subordinate conjunction — do NOT use as a standalone sentence opener.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="cause" style="border-color:#1a5530;">
+  <div class="cat-head" style="background:#eaf5ee;" onclick="toggle(this)">
+    <span class="cat-icon">🔗</span>
+    <span class="cat-title" style="color:#1a5530;">Cause & Effect — Explaining Mechanisms</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#1a553033;color:#1a5530;">5 expressions</span>
+      <span class="cat-arrow open" style="color:#1a5530;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #1a5530;" data-search="consequently therefore result thus hence cause effect" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Consequently,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a5530;" data-en="Consequently," data-fr="Par conséquent," data-es="En consecuencia,">
+          <span class="en">Consequently,</span>
+          <span class="fr-trans">🇫🇷 Par conséquent,</span>
+          <span class="es-trans">🇪🇸 En consecuencia,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="En conséquence,">As a result,</span><span class="alt-chip" data-fr="Par conséquent,">As a consequence,</span><span class="alt-chip" data-fr="Ainsi,">Hence,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a3a7a;" data-domain="chem">
+            <span class="ex-domain-tag" style="background:#ebf2fa;color:#1a3a7a;">⚗️ Chemistry</span><br>
+            "Fatty acids intercalated within the amylose helix, displacing H-bonds. <strong>Consequently,</strong> the O–H stretching band shifted from 3270 to 3288 cm⁻¹."
+          </div>
+          <div class="ex-item" style="border-color:#5a1060;" data-domain="med">
+            <span class="ex-domain-tag" style="background:#f5eafa;color:#5a1060;">🏥 Medicine</span><br>
+            "The immunosuppressive regimen disrupted T-cell differentiation. <strong>Consequently,</strong> graft rejection rates dropped from 34% to 8%."
+          </div>
+        </div>
+        <div class="conn-tip">Strong causal connector — use for physico-chemical or biological mechanisms with clear cause-effect chains.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5530;" data-search="attributed ascribed stems arises due cause" data-domains="bio chem phys med env mat food eng neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'This is attributed to')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a5530;" data-en="This is attributed to" data-fr="Ceci est attribué à" data-es="Esto se atribuye a">
+          <span class="en">This is attributed to</span>
+          <span class="fr-trans">🇫🇷 Ceci est attribué à</span>
+          <span class="es-trans">🇪🇸 Esto se atribuye a</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci est imputé à,">This is ascribed to,</span><span class="alt-chip" data-fr="Ceci découle de,">This stems from,</span><span class="alt-chip" data-fr="Ceci provient de,">This arises from,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#104060;" data-domain="mat">
+            <span class="ex-domain-tag" style="background:#e4f0f0;color:#104060;">🔬 Materials</span><br>
+            "The crystallinity increase <strong>is attributed to</strong> V-type amylose–lipid complexes, which reorganize amorphous chains into ordered helical structures."
+          </div>
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "The 2.3°C surface temperature anomaly <strong>is attributed to</strong> reduced albedo and increased longwave absorption at high latitudes."
+          </div>
+        </div>
+        <div class="conn-tip">The most rigorous formula for attributing a cause. Preferred over 'due to' in formal prose.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5530;" data-search="explained accounted underlying cause mechanism may hypothesis" data-domains="bio chem med food mat neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'This may be explained by')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a5530;" data-en="This may be explained by" data-fr="Ceci peut s'expliquer par" data-es="Esto podría explicarse por">
+          <span class="en">This may be explained by</span>
+          <span class="fr-trans">🇫🇷 Ceci peut s'expliquer par</span>
+          <span class="es-trans">🇪🇸 Esto podría explicarse por</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci peut s'expliquer par,">This can be accounted for by,</span><span class="alt-chip" data-fr="Ceci pourrait sous-tendre,">This may underlie,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#601040;" data-domain="neuro">
+            <span class="ex-domain-tag" style="background:#f8e8f2;color:#601040;">🧠 Neuroscience</span><br>
+            "The attenuated fear response <strong>may be explained by</strong> hyperactivation of the medial prefrontal cortex inhibiting amygdala reactivity."
+          </div>
+        </div>
+        <div class="conn-tip">The modal 'may' introduces epistemic caution — appropriate for mechanistic hypotheses not fully proven.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5530;" data-search="led resulted promoted triggered induced cause sequence" data-domains="bio chem phys med env mat food eng">
+        <button class="copy-btn" onclick="copyConnector(this,'This led to / This resulted in')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-mid">Intermediate</span>
+        <div class="conn-main" style="color:#1a5530;" data-en="This led to / This resulted in" data-fr="Ceci a conduit à / Ceci a abouti à" data-es="Esto llevó a / Esto resultó en">
+          <span class="en">This led to / This resulted in</span>
+          <span class="fr-trans">🇫🇷 Ceci a conduit à / Ceci a abouti à</span>
+          <span class="es-trans">🇪🇸 Esto llevó a / Esto resultó en</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci a favorisé,">This promoted,</span><span class="alt-chip" data-fr="Ceci a déclenché,">This triggered,</span><span class="alt-chip" data-fr="Ceci a induit,">This induced,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#302060;" data-domain="eng">
+            <span class="ex-domain-tag" style="background:#f0f0f8;color:#302060;">⚙️ Engineering</span><br>
+            "Thermal cycling between −40°C and +120°C <strong>led to</strong> micro-crack propagation at grain boundaries, resulting in fatigue failure at 10⁶ cycles."
+          </div>
+        </div>
+        <div class="conn-tip">Ideal for sequential mechanisms — avoids the passive construction 'was caused by'.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5530;" data-search="therefore thus hence thereby logical deduction" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Therefore,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-form">Very formal</span>
+        <div class="conn-main" style="color:#1a5530;" data-en="Therefore," data-fr="Donc," data-es="Por lo tanto,">
+          <span class="en">Therefore,</span>
+          <span class="fr-trans">🇫🇷 Donc,</span>
+          <span class="es-trans">🇪🇸 Por lo tanto,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ainsi,">Thus,</span><span class="alt-chip" data-fr="Ainsi,">Hence,</span><span class="alt-chip" data-fr="Par là même,">Thereby,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#6a1a1a;" data-domain="phys">
+            <span class="ex-domain-tag" style="background:#faeaea;color:#6a1a1a;">⚡ Physics</span><br>
+            "Crystalline regions are impermeable to radiation at this wavelength. <strong>Therefore,</strong> higher crystallinity is expected to reduce optical transmission."
+          </div>
+        </div>
+        <div class="conn-tip">Reserved for strict logical deductions — not appropriate when the conclusion is speculative.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="time" style="border-color:#4a2080;">
+  <div class="cat-head" style="background:#f2eafa;" onclick="toggle(this)">
+    <span class="cat-icon">⏱</span>
+    <span class="cat-title" style="color:#4a2080;">Sequence & Stages — Describing Steps and Processes</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#4a208033;color:#4a2080;">3 expressions</span>
+      <span class="cat-arrow open" style="color:#4a2080;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #4a2080;" data-search="first second third initially subsequently finally sequence stage" data-domains="bio chem phys med env mat food eng neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'First… Subsequently… Finally…')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Structural</span>
+        <div class="conn-main" style="color:#4a2080;" data-en="First… Subsequently… Finally…" data-fr="Premièrement… Ensuite… Enfin…" data-es="En primer lugar… Posteriormente… Finalmente…">
+          <span class="en">First… Subsequently… Finally…</span>
+          <span class="fr-trans">🇫🇷 Premièrement… Ensuite… Enfin…</span>
+          <span class="es-trans">🇪🇸 En primer lugar… Posteriormente… Finalmente…</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Initialement,">Initially,</span><span class="alt-chip" data-fr="Par la suite,">Thereafter,</span><span class="alt-chip" data-fr="In fine,">Ultimately,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a6a2a;" data-domain="bio">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#1a6a2a;">🧬 Biology</span><br>
+            "<strong>First,</strong> viral RNA was reverse-transcribed. <strong>Subsequently,</strong> the cDNA was amplified by PCR. <strong>Finally,</strong> amplicons were sequenced using next-generation platforms."
+          </div>
+          <div class="ex-item" style="border-color:#7a4a00;" data-domain="food">
+            <span class="ex-domain-tag" style="background:#faf2e4;color:#7a4a00;">🌾 Food Science</span><br>
+            "<strong>First,</strong> amylose chains were released during gelatinization. <strong>Subsequently,</strong> fatty acids formed V-type complexes. <strong>Finally,</strong> retrogradation consolidated the network."
+          </div>
+        </div>
+        <div class="conn-tip">The clearest structure for multi-stage processes — ideal for methods, film preparation or biosynthetic pathways.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #4a2080;" data-search="upon during following prior onset sequence stage" data-domains="bio chem phys med mat food eng">
+        <button class="copy-btn" onclick="copyConnector(this,'Upon / During / Following')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Precise</span>
+        <div class="conn-main" style="color:#4a2080;" data-en="Upon / During / Following" data-fr="Lors de / Pendant / Après" data-es="Al / Durante / Tras">
+          <span class="en">Upon / During / Following</span>
+          <span class="fr-trans">🇫🇷 Lors de / Pendant / Après</span>
+          <span class="es-trans">🇪🇸 Al / Durante / Tras</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Préalablement à,">Prior to,</span><span class="alt-chip" data-fr="Au début de,">At the onset of,</span><span class="alt-chip" data-fr="À la suite de,">In the wake of,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a3a7a;" data-domain="chem">
+            <span class="ex-domain-tag" style="background:#ebf2fa;color:#1a3a7a;">⚗️ Chemistry</span><br>
+            "<strong>Upon</strong> cooling of the cast film, V-type amylose–lipid complexes crystallized, contributing new diffraction peaks at 2θ ≈ 9° and 20°."
+          </div>
+        </div>
+        <div class="conn-tip">'Upon + gerund' is elegant in scientific English for simultaneity with a triggering event.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #4a2080;" data-search="progressive gradual stepwise over course sequence" data-domains="bio chem env mat food">
+        <button class="copy-btn" onclick="copyConnector(this,'Progressively / Gradually')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-star empty">★</span><span class="freq-label">Common</span></div>
+        <span class="conn-register reg-high">Process</span>
+        <div class="conn-main" style="color:#4a2080;" data-en="Progressively / Gradually" data-fr="Progressivement / Graduellement" data-es="Progresivamente / Gradualmente">
+          <span class="en">Progressively / Gradually</span>
+          <span class="fr-trans">🇫🇷 Progressivement / Graduellement</span>
+          <span class="es-trans">🇪🇸 Progresivamente / Gradualmente</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Au cours de,">Over the course of,</span><span class="alt-chip" data-fr="De manière progressive,">In a stepwise manner,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "<strong>Progressively,</strong> as mean annual temperatures rose above 2°C, the permafrost layer retreated northward at 4.2 km/decade."
+          </div>
+        </div>
+        <div class="conn-tip">For phenomena that intensify over time — retrogradation, erosion, disease progression.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="illust" style="border-color:#7a4a10;">
+  <div class="cat-head" style="background:#faf2e4;" onclick="toggle(this)">
+    <span class="cat-icon">📌</span>
+    <span class="cat-title" style="color:#7a4a10;">Illustration & Evidence — Supporting an Argument</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#7a4a1033;color:#7a4a10;">4 expressions</span>
+      <span class="cat-arrow open" style="color:#7a4a10;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #7a4a10;" data-search="evidenced demonstrated shown revealed illustrated proof" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'As evidenced by')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a4a10;" data-en="As evidenced by" data-fr="Comme en témoigne" data-es="Como evidenciado por">
+          <span class="en">As evidenced by</span>
+          <span class="fr-trans">🇫🇷 Comme en témoigne</span>
+          <span class="es-trans">🇪🇸 Como evidenciado por</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Comme démontré par,">As demonstrated by,</span><span class="alt-chip" data-fr="Comme montré par,">As shown by,</span><span class="alt-chip" data-fr="Comme révélé par,">As revealed by,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#101050;" data-domain="astro">
+            <span class="ex-domain-tag" style="background:#e8e8f5;color:#101050;">🔭 Astrophysics</span><br>
+            "The binary system is gravitationally bound, <strong>as evidenced by</strong> coherent orbital precession measured over 14 years of VLBI observations."
+          </div>
+          <div class="ex-item" style="border-color:#104060;" data-domain="mat">
+            <span class="ex-domain-tag" style="background:#e4f0f0;color:#104060;">🔬 Materials</span><br>
+            "V-type amylose–lipid complexes were formed, <strong>as evidenced by</strong> new diffraction peaks at 2θ ≈ 9°, 13° and 20°."
+          </div>
+        </div>
+        <div class="conn-tip">The most rigorous formula for linking a claim to its experimental proof. Stronger than 'as shown by'.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a4a10;" data-search="specifically instance particular example" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Specifically,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-mid">Intermediate</span>
+        <div class="conn-main" style="color:#7a4a10;" data-en="Specifically," data-fr="Plus précisément," data-es="Específicamente,">
+          <span class="en">Specifically,</span>
+          <span class="fr-trans">🇫🇷 Plus précisément,</span>
+          <span class="es-trans">🇪🇸 Específicamente,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Par exemple,">For instance,</span><span class="alt-chip" data-fr="En particulier,">In particular,</span><span class="alt-chip" data-fr="Plus précisément,">More precisely,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a6a2a;" data-domain="bio">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#1a6a2a;">🧬 Biology</span><br>
+            "Several cytokines were upregulated. <strong>Specifically,</strong> TNF-α showed a 4.8-fold increase at 24h, while IL-6 peaked at 48h."
+          </div>
+        </div>
+        <div class="conn-tip">'Specifically' is more precise than 'for example' — preferred in analytical discussions.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a4a10;" data-search="consistent agreement confirm supports literature aligns" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'This is consistent with')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a4a10;" data-en="This is consistent with" data-fr="Ceci est cohérent avec" data-es="Esto es consistente con">
+          <span class="en">This is consistent with</span>
+          <span class="fr-trans">🇫🇷 Ceci est cohérent avec</span>
+          <span class="es-trans">🇪🇸 Esto es consistente con</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci est en accord avec,">This is in agreement with,</span><span class="alt-chip" data-fr="Ces résultats confirment,">These findings confirm,</span><span class="alt-chip" data-fr="Ceci s'aligne avec,">This aligns with,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#6a1a1a;" data-domain="phys">
+            <span class="ex-domain-tag" style="background:#faeaea;color:#6a1a1a;">⚡ Physics</span><br>
+            "<strong>This is consistent with</strong> the BCS theory, which predicts a parabolic dependence of Tc on the electron–phonon coupling constant."
+          </div>
+          <div class="ex-item" style="border-color:#5a1060;" data-domain="med">
+            <span class="ex-domain-tag" style="background:#f5eafa;color:#5a1060;">🏥 Medicine</span><br>
+            "<strong>This is consistent with</strong> RCT findings reporting that statin therapy reduces LDL-C by 30–50% in hypercholesterolemic patients."
+          </div>
+        </div>
+        <div class="conn-tip">Ideal formula for positioning your results in relation to the literature.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #7a4a10;" data-search="highlight underscore reflect pinpoint demonstrate" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'These results highlight')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#7a4a10;" data-en="These results highlight" data-fr="Ces résultats mettent en évidence" data-es="Estos resultados destacan">
+          <span class="en">These results highlight</span>
+          <span class="fr-trans">🇫🇷 Ces résultats mettent en évidence</span>
+          <span class="es-trans">🇪🇸 Estos resultados destacan</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ces résultats soulignent,">These findings underscore,</span><span class="alt-chip" data-fr="Ces données indiquent précisément,">These data pinpoint,</span><span class="alt-chip" data-fr="Ces résultats reflètent,">These results reflect,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "<strong>These results highlight</strong> the critical role of soil microbial communities in regulating N₂O emissions under varying soil moisture regimes."
+          </div>
+        </div>
+        <div class="conn-tip">Close a paragraph with impact — draws attention to the broader significance of the result.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="conclu" style="border-color:#1a5a58;">
+  <div class="cat-head" style="background:#e4f5f4;" onclick="toggle(this)">
+    <span class="cat-icon">✅</span>
+    <span class="cat-title" style="color:#1a5a58;">Conclusion & Synthesis — Closing an Argument</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#1a5a5833;color:#1a5a58;">4 expressions</span>
+      <span class="cat-arrow open" style="color:#1a5a58;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #1a5a58;" data-search="taken together collectively overall sum conclusion synthesis" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Taken together,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a5a58;" data-en="Taken together," data-fr="Pris dans leur ensemble," data-es="En conjunto,">
+          <span class="en">Taken together,</span>
+          <span class="fr-trans">🇫🇷 Pris dans leur ensemble,</span>
+          <span class="es-trans">🇪🇸 En conjunto,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Collectivement,">Collectively,</span><span class="alt-chip" data-fr="Dans l'ensemble,">Overall,</span><span class="alt-chip" data-fr="En somme,">In sum,</span><span class="alt-chip" data-fr="Globalement,">In aggregate,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#601040;" data-domain="neuro">
+            <span class="ex-domain-tag" style="background:#f8e8f2;color:#601040;">🧠 Neuroscience</span><br>
+            "<strong>Taken together,</strong> the fMRI, EEG and behavioural data converge to support the dual-process model of working memory consolidation."
+          </div>
+          <div class="ex-item" style="border-color:#7a4a00;" data-domain="food">
+            <span class="ex-domain-tag" style="background:#faf2e4;color:#7a4a00;">🌾 Food Science</span><br>
+            "<strong>Taken together,</strong> these results indicate that coconut powder, essential oil and vegetable oil synergistically increased the CI% of the cassava starch film."
+          </div>
+        </div>
+        <div class="conn-tip">The most elegant formula for synthesizing multiple results — preferred over 'In conclusion' within the Discussion.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5a58;" data-search="suggest indicate imply point conclude findings" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'These findings suggest that')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a5a58;" data-en="These findings suggest that" data-fr="Ces résultats suggèrent que" data-es="Estos hallazgos sugieren que">
+          <span class="en">These findings suggest that</span>
+          <span class="fr-trans">🇫🇷 Ces résultats suggèrent que</span>
+          <span class="es-trans">🇪🇸 Estos hallazgos sugieren que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ces résultats indiquent que,">These results indicate that,</span><span class="alt-chip" data-fr="Ceci implique que,">This implies that,</span><span class="alt-chip" data-fr="Ceci indique,">This points to,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#101050;" data-domain="astro">
+            <span class="ex-domain-tag" style="background:#e8e8f5;color:#101050;">🔭 Astrophysics</span><br>
+            "<strong>These findings suggest that</strong> the observed spectral anomaly is consistent with a black hole mass exceeding 10⁸ M⊙ at the galactic centre."
+          </div>
+        </div>
+        <div class="conn-tip">'Suggest' is more cautious than 'demonstrate' — use when interpreting rather than proving conclusively.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5a58;" data-search="light view considering findings conclusion high register" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'In light of these findings,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Very formal</span>
+        <div class="conn-main" style="color:#1a5a58;" data-en="In light of these findings," data-fr="À la lumière de ces résultats," data-es="A la luz de estos hallazgos,">
+          <span class="en">In light of these findings,</span>
+          <span class="fr-trans">🇫🇷 À la lumière de ces résultats,</span>
+          <span class="es-trans">🇪🇸 A la luz de estos hallazgos,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Au vu de ces résultats,">In view of these results,</span><span class="alt-chip" data-fr="En tenant compte de ces données,">Considering these data,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#302060;" data-domain="eng">
+            <span class="ex-domain-tag" style="background:#f0f0f8;color:#302060;">⚙️ Engineering</span><br>
+            "<strong>In light of these findings,</strong> the proposed composite design offers a viable alternative to conventional CFRP laminates for lightweight structural applications."
+          </div>
+        </div>
+        <div class="conn-tip">High-register formula — perfect for closing the Discussion section or a reviewer reply.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #1a5a58;" data-search="compelling evidence corroborates validates demonstrates conclusion strong" data-domains="bio chem phys med mat food neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'This provides compelling evidence that')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#1a5a58;" data-en="This provides compelling evidence that" data-fr="Ceci fournit des preuves convaincantes que" data-es="Esto proporciona evidencia convincente de que">
+          <span class="en">This provides compelling evidence that</span>
+          <span class="fr-trans">🇫🇷 Ceci fournit des preuves convaincantes que</span>
+          <span class="es-trans">🇪🇸 Esto proporciona evidencia convincente de que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci corrobore l'hypothèse que,">This corroborates the hypothesis that,</span><span class="alt-chip" data-fr="Ceci démontre définitivement,">This definitively demonstrates,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a6a2a;" data-domain="bio">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#1a6a2a;">🧬 Biology</span><br>
+            "<strong>This provides compelling evidence that</strong> CRISPR-Cas9-mediated silencing of PCSK9 durably reduces LDL receptor degradation in hepatocytes."
+          </div>
+        </div>
+        <div class="conn-tip">Reserve for your strongest results confirmed by multiple independent techniques.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="restr" style="border-color:#584a10;">
+  <div class="cat-head" style="background:#f5f0e0;" onclick="toggle(this)">
+    <span class="cat-icon">⚠️</span>
+    <span class="cat-title" style="color:#584a10;">Restriction & Nuance — Limiting the Scope</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#584a1033;color:#584a10;">3 expressions</span>
+      <span class="cat-arrow open" style="color:#584a10;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #584a10;" data-search="noted worth noting acknowledged caveat limitation transparency" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'It should be noted that')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#584a10;" data-en="It should be noted that" data-fr="Il convient de noter que" data-es="Cabe señalar que">
+          <span class="en">It should be noted that</span>
+          <span class="fr-trans">🇫🇷 Il convient de noter que</span>
+          <span class="es-trans">🇪🇸 Cabe señalar que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Il convient de noter que,">It is worth noting that,</span><span class="alt-chip" data-fr="Il faut reconnaître que,">It must be acknowledged that,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#5a1060;" data-domain="med">
+            <span class="ex-domain-tag" style="background:#f5eafa;color:#5a1060;">🏥 Medicine</span><br>
+            "<strong>It should be noted that</strong> the retrospective design limits causal inference, and prospective validation in a larger cohort is warranted."
+          </div>
+          <div class="ex-item" style="border-color:#7a4a00;" data-domain="food">
+            <span class="ex-domain-tag" style="background:#faf2e4;color:#7a4a00;">🌾 Food Science</span><br>
+            "<strong>It should be noted that</strong> the CI% of Trial 5 (23.06%) is lower than Trials 3 and GOOD (~46%), likely reflecting variable retrogradation kinetics."
+          </div>
+        </div>
+        <div class="conn-tip">Transparent formula for signalling anomalies or limitations without undermining the argument.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #584a10;" data-search="may might possibly potentially partly restriction modal epistemic" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'This may be partly due to')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Modal nuance</span>
+        <div class="conn-main" style="color:#584a10;" data-en="This may be partly due to" data-fr="Ceci peut être partiellement dû à" data-es="Esto podría deberse en parte a">
+          <span class="en">This may be partly due to</span>
+          <span class="fr-trans">🇫🇷 Ceci peut être partiellement dû à</span>
+          <span class="es-trans">🇪🇸 Esto podría deberse en parte a</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci pourrait potentiellement refléter,">This could potentially reflect,</span><span class="alt-chip" data-fr="Ceci pourrait être attribué à,">This might be attributed to,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "The discrepancy between modelled and observed sea ice extent <strong>may be partly due to</strong> underrepresentation of sub-grid ocean heat transport in CMIP6."
+          </div>
+        </div>
+        <div class="conn-tip">The word 'may' introduces epistemic modality — use when a cause is plausible but not conclusively proven.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #584a10;" data-search="scope limit conditions tested confines within restriction" data-domains="bio chem phys med env mat food eng neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'Within the scope of this study,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-star empty">★</span><span class="freq-label">Common</span></div>
+        <span class="conn-register reg-high">Scope-setting</span>
+        <div class="conn-main" style="color:#584a10;" data-en="Within the scope of this study," data-fr="Dans le cadre de cette étude," data-es="En el contexto de este estudio,">
+          <span class="en">Within the scope of this study,</span>
+          <span class="fr-trans">🇫🇷 Dans le cadre de cette étude,</span>
+          <span class="es-trans">🇪🇸 En el contexto de este estudio,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Dans les conditions testées,">Under the conditions tested,</span><span class="alt-chip" data-fr="Dans la présente étude,">In the present study,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#1a3a7a;" data-domain="chem">
+            <span class="ex-domain-tag" style="background:#ebf2fa;color:#1a3a7a;">⚗️ Chemistry</span><br>
+            "<strong>Within the scope of this study,</strong> only long-chain saturated fatty acids (C16–C18) were investigated; shorter chains may yield different complex geometries."
+          </div>
+        </div>
+        <div class="conn-tip">Clearly delimits the experimental context — addresses reviewer questions about generalizability.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="emph" style="border-color:#6a1a58;">
+  <div class="cat-head" style="background:#faeaf8;" onclick="toggle(this)">
+    <span class="cat-icon">💡</span>
+    <span class="cat-title" style="color:#6a1a58;">Emphasis & Valorisation — Foregrounding a Result</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#6a1a5833;color:#6a1a58;">3 expressions</span>
+      <span class="cat-arrow open" style="color:#6a1a58;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #6a1a58;" data-search="strikingly markedly substantially dramatically emphasis unexpected" data-domains="bio chem phys med env mat food neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Strikingly,')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-star empty">★</span><span class="freq-label">Common</span></div>
+        <span class="conn-register reg-high">High impact</span>
+        <div class="conn-main" style="color:#6a1a58;" data-en="Strikingly," data-fr="De manière frappante," data-es="De manera sorprendente,">
+          <span class="en">Strikingly,</span>
+          <span class="fr-trans">🇫🇷 De manière frappante,</span>
+          <span class="es-trans">🇪🇸 De manera sorprendente,</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Sensiblement,">Markedly,</span><span class="alt-chip" data-fr="Considérablement,">Dramatically,</span><span class="alt-chip" data-fr="Substantiellement,">Substantially,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#601040;" data-domain="neuro">
+            <span class="ex-domain-tag" style="background:#f8e8f2;color:#601040;">🧠 Neuroscience</span><br>
+            "<strong>Strikingly,</strong> a single session of theta-burst TMS over the left DLPFC produced suppression of rumination-related connectivity for up to 72 hours."
+          </div>
+        </div>
+        <div class="conn-tip">Use sparingly — max 2× per paper — for maximum rhetorical effect on unexpected or exceptional results.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #6a1a58;" data-search="pivotal key central critical role crucial emphasis" data-domains="bio chem phys med env mat food eng neuro">
+        <button class="copy-btn" onclick="copyConnector(this,'plays a pivotal role in')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#6a1a58;" data-en="plays a pivotal role in" data-fr="joue un rôle central dans" data-es="desempeña un papel fundamental en">
+          <span class="en">plays a pivotal role in</span>
+          <span class="fr-trans">🇫🇷 joue un rôle central dans</span>
+          <span class="es-trans">🇪🇸 desempeña un papel fundamental en</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="est un déterminant clé de,">is a key determinant of,</span><span class="alt-chip" data-fr="est central pour,">is central to,</span><span class="alt-chip" data-fr="est essentiel pour,">is critical for,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "Mycorrhizal networks <strong>play a pivotal role in</strong> mediating phosphorus transfer between plant root systems, particularly under nitrogen-limiting conditions."
+          </div>
+        </div>
+        <div class="conn-tip">Highlights the importance of a mechanism — effective for answering reviewer questions on significance.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #6a1a58;" data-search="unambiguous compelling definitive robust strong emphasis proof" data-domains="bio chem phys med mat food neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'This provides unambiguous evidence that')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#6a1a58;" data-en="This provides unambiguous evidence that" data-fr="Ceci fournit des preuves non ambiguës que" data-es="Esto proporciona evidencia inequívoca de que">
+          <span class="en">This provides unambiguous evidence that</span>
+          <span class="fr-trans">🇫🇷 Ceci fournit des preuves non ambiguës que</span>
+          <span class="es-trans">🇪🇸 Esto proporciona evidencia inequívoca de que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Ceci constitue des preuves solides,">This constitutes robust evidence,</span><span class="alt-chip" data-fr="Ceci démontre définitivement,">This definitively demonstrates,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#6a1a1a;" data-domain="phys">
+            <span class="ex-domain-tag" style="background:#faeaea;color:#6a1a1a;">⚡ Physics</span><br>
+            "The coherent Josephson oscillations at 4.2 K <strong>provide unambiguous evidence that</strong> the interface is a superconducting proximity junction."
+          </div>
+        </div>
+        <div class="conn-tip">Reserve for results confirmed by multiple independent techniques — the strongest evidential claim.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="comp" style="border-color:#205050;">
+  <div class="cat-head" style="background:#e4f0f0;" onclick="toggle(this)">
+    <span class="cat-icon">📊</span>
+    <span class="cat-title" style="color:#205050;">Comparison — Quantitative and Qualitative Comparisons</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#20505033;color:#205050;">3 expressions</span>
+      <span class="cat-arrow open" style="color:#205050;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #205050;" data-search="compared relative proportion higher lower fold comparison" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Compared to / Relative to')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-label">Essential</span></div>
+        <span class="conn-register reg-high">Quantitative</span>
+        <div class="conn-main" style="color:#205050;" data-en="Compared to / Relative to" data-fr="Par rapport à / Comparé à" data-es="En comparación con / En relación con">
+          <span class="en">Compared to / Relative to</span>
+          <span class="fr-trans">🇫🇷 Par rapport à / Comparé à</span>
+          <span class="es-trans">🇪🇸 En comparación con / En relación con</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="En comparaison avec,">In comparison with,</span><span class="alt-chip" data-fr="En ce qui concerne,">With respect to,</span><span class="alt-chip" data-fr="Comparé à,">As compared with,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#5a1060;" data-domain="med">
+            <span class="ex-domain-tag" style="background:#f5eafa;color:#5a1060;">🏥 Medicine</span><br>
+            "<strong>Compared to</strong> placebo, the treatment arm exhibited a 3.2-fold reduction in CRP levels (p < 0.001) at 8 weeks post-intervention."
+          </div>
+        </div>
+        <div class="conn-tip">'Compared with' (UK) preferred for strict statistical comparisons; 'compared to' (US) more general.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #205050;" data-search="superior inferior outperform surpass comparison exceed" data-domains="bio chem mat food eng">
+        <button class="copy-btn" onclick="copyConnector(this,'outperformed / surpassed')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#205050;" data-en="outperformed / surpassed" data-fr="a surpassé / a dépassé" data-es="superó / sobrepasó">
+          <span class="en">outperformed / surpassed</span>
+          <span class="fr-trans">🇫🇷 a surpassé / a dépassé</span>
+          <span class="es-trans">🇪🇸 superó / sobrepasó</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="a dépassé,">exceeded,</span><span class="alt-chip" data-fr="était supérieur à,">was superior to,</span><span class="alt-chip" data-fr="a montré un X plus élevé que,">showed greater X than,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#302060;" data-domain="eng">
+            <span class="ex-domain-tag" style="background:#f0f0f8;color:#302060;">⚙️ Engineering</span><br>
+            "The novel alloy <strong>outperformed</strong> the reference grade A7075 by 22% in fatigue life and 18% in specific energy absorption under crash loading."
+          </div>
+        </div>
+        <div class="conn-tip">Active verb construction — more direct and impactful than passive 'was shown to be superior to'.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #205050;" data-search="order magnitude comparable similar analogous comparison scale" data-domains="bio chem phys env astro">
+        <button class="copy-btn" onclick="copyConnector(this,'of the same order of magnitude as')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-star empty">★</span><span class="freq-label">Common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#205050;" data-en="of the same order of magnitude as" data-fr="du même ordre de grandeur que" data-es="del mismo orden de magnitud que">
+          <span class="en">of the same order of magnitude as</span>
+          <span class="fr-trans">🇫🇷 du même ordre de grandeur que</span>
+          <span class="es-trans">🇪🇸 del mismo orden de magnitud que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="comparable à,">comparable to,</span><span class="alt-chip" data-fr="analogue à,">analogous to,</span><span class="alt-chip" data-fr="équivalent à,">on par with,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#101050;" data-domain="astro">
+            <span class="ex-domain-tag" style="background:#e8e8f5;color:#101050;">🔭 Astrophysics</span><br>
+            "The estimated stellar mass of 2.3 × 10¹¹ M⊙ is <strong>of the same order of magnitude as</strong> the Milky Way, consistent with a major merger classification."
+          </div>
+        </div>
+        <div class="conn-tip">Essential in physics, astrophysics and chemistry for quantitative comparisons across scales.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="hyp" style="border-color:#502010;">
+  <div class="cat-head" style="background:#f8ece4;" onclick="toggle(this)">
+    <span class="cat-icon">🧪</span>
+    <span class="cat-title" style="color:#502010;">Hypothesis & Speculation — Formulating Interpretations</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#50201033;color:#502010;">3 expressions</span>
+      <span class="cat-arrow open" style="color:#502010;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    
+    <div class="conn-grid">
+      <div class="conn-card" style="border-top:3px solid #502010;" data-search="speculate propose hypothesize postulate hypothesis suggest" data-domains="bio chem phys med env mat food neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'We hypothesize that / We propose that')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Formal</span>
+        <div class="conn-main" style="color:#502010;" data-en="We hypothesize that / We propose that" data-fr="Nous émettons l'hypothèse que / Nous proposons que" data-es="Planteamos la hipótesis de que / Proponemos que">
+          <span class="en">We hypothesize that / We propose that</span>
+          <span class="fr-trans">🇫🇷 Nous émettons l'hypothèse que / Nous proposons que</span>
+          <span class="es-trans">🇪🇸 Planteamos la hipótesis de que / Proponemos que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Nous spéculons que,">We speculate that,</span><span class="alt-chip" data-fr="Nous postulons que,">We postulate that,</span><span class="alt-chip" data-fr="Nous suggérons que,">We suggest that,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#601040;" data-domain="neuro">
+            <span class="ex-domain-tag" style="background:#f8e8f2;color:#601040;">🧠 Neuroscience</span><br>
+            "<strong>We hypothesize that</strong> the observed desynchronization of theta oscillations reflects a breakdown in predictive coding under acute stress."
+          </div>
+        </div>
+        <div class="conn-tip">Use 'hypothesize' for pre-experimental propositions and 'propose' for post-hoc interpretations.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #502010;" data-search="possible explanation plausible interpretation conceivable hypothesis" data-domains="bio chem phys med env mat food neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'One possible explanation is that')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Epistemic</span>
+        <div class="conn-main" style="color:#502010;" data-en="One possible explanation is that" data-fr="Une explication possible est que" data-es="Una posible explicación es que">
+          <span class="en">One possible explanation is that</span>
+          <span class="fr-trans">🇫🇷 Une explication possible est que</span>
+          <span class="es-trans">🇪🇸 Una posible explicación es que</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Une interprétation plausible est que,">A plausible interpretation is that,</span><span class="alt-chip" data-fr="Il est concevable que,">It is conceivable that,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#2a5a10;" data-domain="env">
+            <span class="ex-domain-tag" style="background:#eaf5ee;color:#2a5a10;">🌿 Environment</span><br>
+            "<strong>One possible explanation is that</strong> accelerated soil carbon mineralization above 4°C reflects a shift from fungal to bacterial decomposers."
+          </div>
+        </div>
+        <div class="conn-tip">Introduces a mechanistic interpretation without claiming certainty — ideal when data support but do not conclusively prove.</div>
+      </div>
+      <div class="conn-card" style="border-top:3px solid #502010;" data-search="future work further investigation needed warrant prospective" data-domains="bio chem phys med env mat food eng neuro astro">
+        <button class="copy-btn" onclick="copyConnector(this,'Further investigation is warranted to')" title="Copy">⎘ Copy</button>
+        <div class="freq-stars"><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star filled">★</span><span class="freq-star empty">★</span><span class="freq-label">Very common</span></div>
+        <span class="conn-register reg-high">Prospective</span>
+        <div class="conn-main" style="color:#502010;" data-en="Further investigation is warranted to" data-fr="Des investigations complémentaires sont nécessaires pour" data-es="Se requiere investigación adicional para">
+          <span class="en">Further investigation is warranted to</span>
+          <span class="fr-trans">🇫🇷 Des investigations complémentaires sont nécessaires pour</span>
+          <span class="es-trans">🇪🇸 Se requiere investigación adicional para</span>
+        </div>
+        <div class="conn-alts"><span class="alt-chip" data-fr="Les travaux futurs devraient aborder,">Future work should address,</span><span class="alt-chip" data-fr="Ceci mérite une étude approfondie,">This warrants further study,</span></div>
+        <div class="examples-wrap">
+          <div class="ex-item" style="border-color:#104060;" data-domain="mat">
+            <span class="ex-domain-tag" style="background:#e4f0f0;color:#104060;">🔬 Materials</span><br>
+            "<strong>Further investigation is warranted to</strong> determine the long-term stability of V-type amylose–lipid complexes under varying temperature and humidity storage conditions."
+          </div>
+        </div>
+        <div class="conn-tip">Opens a prospective perspective — signals intellectual honesty and invites future research.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="verbs" style="border-color:#1a3060;">
+  <div class="cat-head" style="background:#e8eef8;" onclick="toggle(this)">
+    <span class="cat-icon">🖊</span>
+    <span class="cat-title" style="color:#1a3060;">Reporting Verbs — Verbes de Reporting</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#1a306033;color:#1a3060;">5 levels · 30+ verbs</span>
+      <span class="cat-arrow open" style="color:#1a3060;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    <p style="font-size:12.5px;color:var(--ink2);margin-bottom:14px;">The choice of reporting verb signals your level of confidence in a result. Using the wrong verb is a major peer-review red flag. <strong>Rule: the verb must match the strength of your evidence.</strong></p>
+    <table class="verb-table">
+      <thead>
+        <tr><th>Confidence Level</th><th>English Verbs</th><th>Français</th><th>Español</th><th>When to use</th><th>Example</th></tr>
+      </thead>
+      <tbody>
+        <tr style="background:rgba(26,48,96,0.08)!important;">
+          <td><strong style="color:#1a3060;">🔵 Certainty</strong><br><div class="confidence-bar"><div class="confidence-fill" style="width:100%;background:#1a3060;"></div></div></td>
+          <td><strong>demonstrates · proves · establishes · confirms</strong></td>
+          <td><em>démontre · prouve · établit · confirme</em></td>
+          <td><em>demuestra · prueba · establece · confirma</em></td>
+          <td>Direct, reproducible, irrefutable evidence from multiple methods</td>
+          <td><em>"This <strong>demonstrates</strong> that…"</em></td>
+        </tr>
+        <tr>
+          <td><strong style="color:#1a5530;">🟢 Strong evidence</strong><br><div class="confidence-bar"><div class="confidence-fill" style="width:80%;background:#1a5530;"></div></div></td>
+          <td><strong>shows · reveals · indicates · reports · finds</strong></td>
+          <td><em>montre · révèle · indique · rapporte · constate</em></td>
+          <td><em>muestra · revela · indica · reporta · encuentra</em></td>
+          <td>Clear, statistically significant result from one method</td>
+          <td><em>"The data <strong>reveal</strong> that…"</em></td>
+        </tr>
+        <tr style="background:rgba(100,80,20,0.06)!important;">
+          <td><strong style="color:#604010;">🟡 Moderate evidence</strong><br><div class="confidence-bar"><div class="confidence-fill" style="width:60%;background:#a07020;"></div></div></td>
+          <td><strong>suggests · implies · appears to · supports</strong></td>
+          <td><em>suggère · implique · semble · soutient</em></td>
+          <td><em>sugiere · implica · parece · respalda</em></td>
+          <td>Partial evidence or when results need further confirmation</td>
+          <td><em>"This <strong>suggests</strong> that…"</em></td>
+        </tr>
+        <tr>
+          <td><strong style="color:#803010;">🟠 Tentative</strong><br><div class="confidence-bar"><div class="confidence-fill" style="width:40%;background:#b04020;"></div></div></td>
+          <td><strong>may indicate · could suggest · appears to support</strong></td>
+          <td><em>pourrait indiquer · semble suggérer · semble soutenir</em></td>
+          <td><em>podría indicar · parece sugerir · podría respaldar</em></td>
+          <td>Preliminary, exploratory or indirect evidence</td>
+          <td><em>"These findings <strong>may indicate</strong> that…"</em></td>
+        </tr>
+        <tr style="background:rgba(120,20,20,0.06)!important;">
+          <td><strong style="color:#801010;">🔴 Speculation</strong><br><div class="confidence-bar"><div class="confidence-fill" style="width:20%;background:#a02020;"></div></div></td>
+          <td><strong>speculates · hypothesizes · raises the possibility that</strong></td>
+          <td><em>spécule · émet l'hypothèse · suggère la possibilité que</em></td>
+          <td><em>especula · plantea la hipótesis · sugiere la posibilidad de</em></td>
+          <td>Interpretive or mechanistic commentary without direct proof</td>
+          <td><em>"We <strong>hypothesize</strong> that…"</em></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="avoid-section" style="margin-top:14px;">
+      <div class="avoid-title">❌ 5 most dangerous overclaims — avoid at all costs</div>
+      <div class="avoid-grid">
+        <div class="avoid-item avoid-bad">✗ <strong>"proves"</strong> for a single experiment → nothing is ever fully "proved" in science</div>
+        <div class="avoid-item avoid-bad">✗ <strong>"demonstrates"</strong> for correlational data → use "suggests" or "indicates" instead</div>
+        <div class="avoid-item avoid-bad">✗ <strong>"clearly shows"</strong> (redundant) → "shows" is sufficient; "clearly" irritates reviewers</div>
+        <div class="avoid-item avoid-bad">✗ <strong>"obviously"</strong> / <strong>"it is obvious that"</strong> → condescending, never scientific</div>
+        <div class="avoid-item avoid-bad">✗ <strong>"we believe that"</strong> → too subjective; use "we propose" or "we hypothesize" instead</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="imrad" style="border-color:#304010;">
+  <div class="cat-head" style="background:#ecf5e0;" onclick="toggle(this)">
+    <span class="cat-icon">📋</span>
+    <span class="cat-title" style="color:#304010;">IMRaD Section Phrases — Expressions par Section</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#30401033;color:#304010;">5 sections · 40+ phrases</span>
+      <span class="cat-arrow open" style="color:#304010;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    <p style="font-size:12.5px;color:var(--ink2);margin-bottom:14px;">Each section of a scientific paper has its own rhetorical conventions and preferred connectors. Using phrases from the wrong section is a common stylistic error in non-native writing.</p>
+    <div class="imrad-tabs">
+      <div class="imrad-tab active" onclick="showImrad('intro',this)">Introduction</div>
+      <div class="imrad-tab" onclick="showImrad('method',this)">Methods</div>
+      <div class="imrad-tab" onclick="showImrad('results',this)">Results</div>
+      <div class="imrad-tab" onclick="showImrad('discussion',this)">Discussion</div>
+      <div class="imrad-tab" onclick="showImrad('conclusion',this)">Conclusion</div>
+    </div>
+
+    <!-- INTRODUCTION -->
+    <div class="imrad-panel active" id="imrad-intro">
+      <div class="imrad-grid">
+        <div class="imrad-card" style="border-color:#304010;">
+          <h4 style="color:#304010;">Establishing context</h4>
+          <div class="imrad-phrase">"X is a well-established phenomenon in…"</div>
+          <div class="imrad-fr">🇫🇷 X est un phénomène bien établi dans…</div>
+          <div class="imrad-phrase">"Over the past decade, considerable attention has been paid to…"</div>
+          <div class="imrad-fr">🇫🇷 Au cours de la dernière décennie, une attention considérable a été portée à…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#304010;">
+          <h4 style="color:#304010;">Identifying the gap</h4>
+          <div class="imrad-phrase">"However, to date, little is known about…"</div>
+          <div class="imrad-fr">🇫🇷 Cependant, à ce jour, peu de choses sont connues sur…</div>
+          <div class="imrad-phrase">"Despite significant progress, a key question remains unanswered: …"</div>
+          <div class="imrad-fr">🇫🇷 Malgré des progrès significatifs, une question clé reste sans réponse : …</div>
+        </div>
+        <div class="imrad-card" style="border-color:#304010;">
+          <h4 style="color:#304010;">Stating objectives</h4>
+          <div class="imrad-phrase">"The aim of this study was to…"</div>
+          <div class="imrad-fr">🇫🇷 L'objectif de cette étude était de…</div>
+          <div class="imrad-phrase">"We therefore investigated / sought to determine…"</div>
+          <div class="imrad-fr">🇫🇷 Nous avons donc étudié / cherché à déterminer…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#304010;">
+          <h4 style="color:#304010;">Previewing structure</h4>
+          <div class="imrad-phrase">"This paper is structured as follows: …"</div>
+          <div class="imrad-fr">🇫🇷 Cet article est structuré comme suit : …</div>
+          <div class="imrad-phrase">"Section 2 describes… Section 3 presents…"</div>
+          <div class="imrad-fr">🇫🇷 La section 2 décrit… La section 3 présente…</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- METHODS -->
+    <div class="imrad-panel" id="imrad-method">
+      <div class="imrad-grid">
+        <div class="imrad-card" style="border-color:#205050;">
+          <h4 style="color:#205050;">Describing procedures</h4>
+          <div class="imrad-phrase">"[Samples] were [prepared / treated / analyzed] as follows…"</div>
+          <div class="imrad-fr">🇫🇷 [Les échantillons] ont été [préparés / traités / analysés] comme suit…</div>
+          <div class="imrad-phrase">"Briefly, [key step] was performed by…"</div>
+          <div class="imrad-fr">🇫🇷 Brièvement, [l'étape clé] a été réalisée par…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#205050;">
+          <h4 style="color:#205050;">Justifying choices</h4>
+          <div class="imrad-phrase">"[Method X] was selected because…"</div>
+          <div class="imrad-fr">🇫🇷 [La méthode X] a été sélectionnée car…</div>
+          <div class="imrad-phrase">"This approach was adopted in accordance with [reference]."</div>
+          <div class="imrad-fr">🇫🇷 Cette approche a été adoptée conformément à [référence].</div>
+        </div>
+        <div class="imrad-card" style="border-color:#205050;">
+          <h4 style="color:#205050;">Statistical analysis</h4>
+          <div class="imrad-phrase">"Statistical significance was set at p &lt; 0.05."</div>
+          <div class="imrad-fr">🇫🇷 Le seuil de significativité statistique a été fixé à p &lt; 0,05.</div>
+          <div class="imrad-phrase">"Data are expressed as mean ± standard deviation (n = …)."</div>
+          <div class="imrad-fr">🇫🇷 Les données sont exprimées en moyenne ± écart-type (n = …).</div>
+        </div>
+        <div class="imrad-card" style="border-color:#205050;">
+          <h4 style="color:#205050;">Reproducibility</h4>
+          <div class="imrad-phrase">"All experiments were performed in triplicate."</div>
+          <div class="imrad-fr">🇫🇷 Toutes les expériences ont été réalisées en triplicat.</div>
+          <div class="imrad-phrase">"Unless otherwise stated, all reagents were of analytical grade."</div>
+          <div class="imrad-fr">🇫🇷 Sauf indication contraire, tous les réactifs étaient de qualité analytique.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULTS -->
+    <div class="imrad-panel" id="imrad-results">
+      <div class="imrad-grid">
+        <div class="imrad-card" style="border-color:#1a4a7a;">
+          <h4 style="color:#1a4a7a;">Presenting data</h4>
+          <div class="imrad-phrase">"As shown in Figure X / Table X, …"</div>
+          <div class="imrad-fr">🇫🇷 Comme montré à la Figure X / au Tableau X, …</div>
+          <div class="imrad-phrase">"The results revealed that [parameter] increased/decreased by X%."</div>
+          <div class="imrad-fr">🇫🇷 Les résultats ont révélé que [paramètre] a augmenté/diminué de X%.</div>
+        </div>
+        <div class="imrad-card" style="border-color:#1a4a7a;">
+          <h4 style="color:#1a4a7a;">Quantifying differences</h4>
+          <div class="imrad-phrase">"A statistically significant [increase / decrease] was observed (p &lt; 0.05)."</div>
+          <div class="imrad-fr">🇫🇷 Une [augmentation / diminution] statistiquement significative a été observée (p &lt; 0,05).</div>
+          <div class="imrad-phrase">"The [treatment group] exhibited a [X-fold] increase compared to [control]."</div>
+          <div class="imrad-fr">🇫🇷 Le [groupe traité] a présenté une augmentation de [X fois] par rapport au [contrôle].</div>
+        </div>
+        <div class="imrad-card" style="border-color:#1a4a7a;">
+          <h4 style="color:#1a4a7a;">Reporting absence</h4>
+          <div class="imrad-phrase">"No significant difference was detected between…"</div>
+          <div class="imrad-fr">🇫🇷 Aucune différence significative n'a été détectée entre…</div>
+          <div class="imrad-phrase">"[Parameter X] remained unchanged across all conditions (p > 0.05)."</div>
+          <div class="imrad-fr">🇫🇷 [Le paramètre X] est resté inchangé dans toutes les conditions (p > 0,05).</div>
+        </div>
+        <div class="imrad-card" style="border-color:#1a4a7a;">
+          <h4 style="color:#1a4a7a;">Noting anomalies</h4>
+          <div class="imrad-phrase">"One notable exception was observed for [sample/condition], in which…"</div>
+          <div class="imrad-fr">🇫🇷 Une exception notable a été observée pour [l'échantillon/condition], dans laquelle…</div>
+          <div class="imrad-phrase">"Interestingly, [result X] deviated from the general trend."</div>
+          <div class="imrad-fr">🇫🇷 Fait intéressant, [le résultat X] s'écartait de la tendance générale.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DISCUSSION -->
+    <div class="imrad-panel" id="imrad-discussion">
+      <div class="imrad-grid">
+        <div class="imrad-card" style="border-color:#7a4a10;">
+          <h4 style="color:#7a4a10;">Interpreting results</h4>
+          <div class="imrad-phrase">"The increase in [X] observed in [condition] is attributed to…"</div>
+          <div class="imrad-fr">🇫🇷 L'augmentation de [X] observée dans [condition] est attribuée à…</div>
+          <div class="imrad-phrase">"This finding may be explained by [mechanism], which…"</div>
+          <div class="imrad-fr">🇫🇷 Ce résultat peut s'expliquer par [mécanisme], qui…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#7a4a10;">
+          <h4 style="color:#7a4a10;">Comparing with literature</h4>
+          <div class="imrad-phrase">"This is consistent with [Author et al., year], who reported…"</div>
+          <div class="imrad-fr">🇫🇷 Ceci est cohérent avec [Auteur et al., année], qui ont rapporté…</div>
+          <div class="imrad-phrase">"In contrast to [Author et al., year], who found…, the present study…"</div>
+          <div class="imrad-fr">🇫🇷 Contrairement à [Auteur et al., année], qui ont trouvé…, la présente étude…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#7a4a10;">
+          <h4 style="color:#7a4a10;">Addressing limitations</h4>
+          <div class="imrad-phrase">"It should be acknowledged that this study has several limitations."</div>
+          <div class="imrad-fr">🇫🇷 Il convient de reconnaître que cette étude présente certaines limites.</div>
+          <div class="imrad-phrase">"The generalizability of these findings may be limited by…"</div>
+          <div class="imrad-fr">🇫🇷 La généralisabilité de ces résultats peut être limitée par…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#7a4a10;">
+          <h4 style="color:#7a4a10;">Implications</h4>
+          <div class="imrad-phrase">"These findings have important implications for…"</div>
+          <div class="imrad-fr">🇫🇷 Ces résultats ont des implications importantes pour…</div>
+          <div class="imrad-phrase">"The present results open new avenues for [application / research]."</div>
+          <div class="imrad-fr">🇫🇷 Les présents résultats ouvrent de nouvelles perspectives pour [application / recherche].</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="imrad-panel" id="imrad-conclusion">
+      <div class="imrad-grid">
+        <div class="imrad-card" style="border-color:#1a5a58;">
+          <h4 style="color:#1a5a58;">Summarising</h4>
+          <div class="imrad-phrase">"In summary, this study demonstrated that…"</div>
+          <div class="imrad-fr">🇫🇷 En résumé, cette étude a démontré que…</div>
+          <div class="imrad-phrase">"Taken together, the results of this study indicate that…"</div>
+          <div class="imrad-fr">🇫🇷 Pris dans leur ensemble, les résultats de cette étude indiquent que…</div>
+        </div>
+        <div class="imrad-card" style="border-color:#1a5a58;">
+          <h4 style="color:#1a5a58;">Recommending future work</h4>
+          <div class="imrad-phrase">"Further research is needed to elucidate the mechanisms underlying…"</div>
+          <div class="imrad-fr">🇫🇷 Des recherches supplémentaires sont nécessaires pour élucider les mécanismes sous-jacents à…</div>
+          <div class="imrad-phrase">"Future studies should investigate whether [X] holds under [Y conditions]."</div>
+          <div class="imrad-fr">🇫🇷 Les études futures devraient examiner si [X] se vérifie dans [conditions Y].</div>
+        </div>
+        <div class="imrad-card" style="border-color:#1a5a58;">
+          <h4 style="color:#1a5a58;">Broader significance</h4>
+          <div class="imrad-phrase">"These findings contribute to our understanding of…"</div>
+          <div class="imrad-fr">🇫🇷 Ces résultats contribuent à notre compréhension de…</div>
+          <div class="imrad-phrase">"The approach proposed here offers a promising framework for…"</div>
+          <div class="imrad-fr">🇫🇷 L'approche proposée ici offre un cadre prometteur pour…</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="cat-block" id="review" style="border-color:#105050;">
+  <div class="cat-head" style="background:#e0f5f5;" onclick="toggle(this)">
+    <span class="cat-icon">📝</span>
+    <span class="cat-title" style="color:#105050;">Reviewer Reply Phrases — Réponses aux Reviewers</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#10505033;color:#105050;">12 situations</span>
+      <span class="cat-arrow open" style="color:#105050;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    <p style="font-size:12.5px;color:var(--ink2);margin-bottom:14px;">These phrases are specifically designed for point-by-point reviewer response letters. They maintain a respectful, constructive tone while clearly addressing each comment.</p>
+    <div class="reviewer-grid">
+      <div class="rev-card">
+        <div class="rev-situation">Opening the response letter</div>
+        <div class="rev-phrase">"We thank the Reviewers for their thorough evaluation of our manuscript and for the constructive and insightful comments, which have significantly improved the quality of this work."</div>
+        <div class="rev-fr">🇫🇷 Nous remercions les Reviewers pour leur évaluation approfondie et leurs commentaires constructifs, qui ont significativement amélioré la qualité de ce travail.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Acknowledging a specific comment</div>
+        <div class="rev-phrase">"As suggested by Reviewer 1, we have [revised / added / clarified] the [section / figure / data] to address this concern."</div>
+        <div class="rev-fr">🇫🇷 Comme suggéré par le Reviewer 1, nous avons [révisé / ajouté / clarifié] la [section / figure / données] pour répondre à cette préoccupation.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Agreeing with a critique</div>
+        <div class="rev-phrase">"We fully agree with the Reviewer's assessment that [issue X] required more rigorous justification. Accordingly, we have revised the manuscript to include [specific addition]."</div>
+        <div class="rev-fr">🇫🇷 Nous sommes entièrement d'accord avec l'évaluation du Reviewer selon laquelle [problème X] nécessitait une justification plus rigoureuse. En conséquence, nous avons révisé le manuscrit.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Respectfully disagreeing</div>
+        <div class="rev-phrase">"We respectfully disagree with this assessment. While we appreciate the Reviewer's perspective, we note that [evidence/argument]. Nevertheless, we have revised the text to clarify this point."</div>
+        <div class="rev-fr">🇫🇷 Nous nous permettons respectueusement de ne pas partager cette évaluation. Bien que nous appréciions la perspective du Reviewer, nous notons que [preuve/argument]. Néanmoins, nous avons révisé le texte.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Confirming manuscript change</div>
+        <div class="rev-phrase">"This has been corrected / updated / expanded in the revised manuscript (see [page X, line Y] / [Figure X] / [Table X])."</div>
+        <div class="rev-fr">🇫🇷 Ceci a été corrigé / mis à jour / développé dans le manuscrit révisé (voir [page X, ligne Y] / [Figure X] / [Tableau X]).</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Explaining a limitation</div>
+        <div class="rev-phrase">"We acknowledge this limitation. However, within the scope of the present study, [constraint]. Future work will address this by [approach]."</div>
+        <div class="rev-fr">🇫🇷 Nous reconnaissons cette limitation. Cependant, dans le cadre de la présente étude, [contrainte]. Les travaux futurs aborderont ceci par [approche].</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Adding a reference</div>
+        <div class="rev-phrase">"We thank the Reviewer for this suggestion. The reference [Author et al., year] has been added to the manuscript to support [specific claim] (see revised [Section X, p. Y])."</div>
+        <div class="rev-fr">🇫🇷 Nous remercions le Reviewer pour cette suggestion. La référence [Auteur et al., année] a été ajoutée au manuscrit pour soutenir [affirmation spécifique].</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Correcting an error</div>
+        <div class="rev-phrase">"The Reviewer is correct. We apologize for this oversight. [The error / inconsistency / citation] has been corrected in the revised version."</div>
+        <div class="rev-fr">🇫🇷 Le Reviewer a raison. Nous nous excusons pour cette omission. [L'erreur / l'incohérence / la citation] a été corrigée dans la version révisée.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Providing additional data</div>
+        <div class="rev-phrase">"To address this comment, we have performed [additional analysis / experiment] and the results are now presented in [Figure X / Table X / Supplementary Data]."</div>
+        <div class="rev-fr">🇫🇷 Pour répondre à ce commentaire, nous avons réalisé [une analyse / expérience supplémentaire] et les résultats sont maintenant présentés dans [Figure X / Tableau X / Données supplémentaires].</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Clarifying terminology</div>
+        <div class="rev-phrase">"We have revised the text to more precisely define [term / concept]. Specifically, we now state: '[revised sentence]'."</div>
+        <div class="rev-fr">🇫🇷 Nous avons révisé le texte pour définir plus précisément [terme / concept]. Plus précisément, nous indiquons désormais : '[phrase révisée]'.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Summarising all changes</div>
+        <div class="rev-phrase">"A summary of all changes made to the manuscript in response to both Reviewers' comments is provided below. Changes are highlighted in [blue / tracked changes] in the revised version."</div>
+        <div class="rev-fr">🇫🇷 Un résumé de toutes les modifications apportées au manuscrit en réponse aux commentaires des deux Reviewers est fourni ci-dessous.</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-situation">Closing the response</div>
+        <div class="rev-phrase">"We hope that the revised manuscript now meets the standards of [Journal Name] and we remain at the Reviewers' disposal for any further questions."</div>
+        <div class="rev-fr">🇫🇷 Nous espérons que le manuscrit révisé répond désormais aux exigences de [Nom du Journal] et nous restons à la disposition des Reviewers pour toute question supplémentaire.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="faux" style="border-color:#5a3080;">
+  <div class="cat-head" style="background:#f0eafa;" onclick="toggle(this)">
+    <span class="cat-icon">⚠</span>
+    <span class="cat-title" style="color:#5a3080;">Faux Amis — False Friends for French Speakers</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#5a308033;color:#5a3080;">15 traps</span>
+      <span class="cat-arrow open" style="color:#5a3080;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    <p style="font-size:12.5px;color:var(--ink2);margin-bottom:14px;">These English words look like French words but have completely different meanings. They cause systematic translation errors in papers by French-speaking researchers.</p>
+    <div class="faux-grid">
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Actually" <span style="font-size:11px;font-weight:400;color:#888;">≠ Actuellement</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>In reality / In fact</strong></div>
+        <div class="faux-note">🇫🇷 "Actuellement" = <em>Currently / At present</em><br>Use "currently" or "at present" for time reference.</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Eventually" <span style="font-size:11px;font-weight:400;color:#888;">≠ Éventuellement</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>In the end / Ultimately / Finally</strong></div>
+        <div class="faux-note">🇫🇷 "Éventuellement" = <em>Possibly / If need be</em><br>Use "possibly" or "if applicable" for conditionality.</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Significant" <span style="font-size:11px;font-weight:400;color:#888;">≠ always statistiquement significatif</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Can mean: <strong>Notable / Substantial / Important</strong></div>
+        <div class="faux-note">In science, always specify: "statistically significant (p &lt; 0.05)" vs "markedly increased" for qualitative use.</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Sensible" <span style="font-size:11px;font-weight:400;color:#888;">≠ Sensible (sensitive)</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>Reasonable / Prudent / Judicious</strong></div>
+        <div class="faux-note">🇫🇷 "Sensible" (sensitive) = <em>Sensitive / Responsive</em><br>Use "sensitive" for instruments and biological responses.</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Proper" <span style="font-size:11px;font-weight:400;color:#888;">≠ Propre (own/clean)</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>Appropriate / Correct / Suitable</strong></div>
+        <div class="faux-note">🇫🇷 "Propre" = <em>Own (its own) / Clean</em><br>Use "appropriate" or "suitable" for methodology.</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Important" <span style="font-size:11px;font-weight:400;color:#888;">often overused</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Reserve for: <strong>truly fundamental findings</strong></div>
+        <div class="faux-note">French writers overuse "important". In English, use "substantial", "considerable", "notable", "significant" for quantity/size.</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "To realize" <span style="font-size:11px;font-weight:400;color:#888;">≠ Réaliser (to carry out)</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>To become aware of / To understand</strong></div>
+        <div class="faux-note">🇫🇷 "Réaliser une expérience" = <em>To carry out / To perform / To conduct an experiment</em></div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Assist" <span style="font-size:11px;font-weight:400;color:#888;">≠ Assister à (to attend)</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>To help / To aid / To support</strong></div>
+        <div class="faux-note">🇫🇷 "Assister à une conférence" = <em>To attend a conference</em> (not "to assist at")</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Pretend" <span style="font-size:11px;font-weight:400;color:#888;">≠ Prétendre (to claim)</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>To make believe / To feign</strong></div>
+        <div class="faux-note">🇫🇷 "Certains auteurs prétendent que" = <em>Some authors claim / argue that</em></div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Confirm" ≠ always "valider"</div>
+        <div class="faux-right" style="color:var(--cause);">✓ "Confirm" implies prior hypothesis — use "show" for new findings</div>
+        <div class="faux-note">Use "confirm" only when your result validates a pre-existing hypothesis. For new observations, use "demonstrate", "reveal" or "show".</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Verify" <span style="font-size:11px;font-weight:400;color:#888;">stronger than vérifier</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ More formal than "check" — implies rigorous validation</div>
+        <div class="faux-note">In scientific English, "verify" implies exhaustive proof. For routine checking, use "confirm", "assess" or "validate".</div>
+      </div>
+      <div class="faux-card">
+        <div class="faux-wrong">✗ "Ignore" <span style="font-size:11px;font-weight:400;color:#888;">≠ Ignorer (not to know)</span></div>
+        <div class="faux-right" style="color:var(--cause);">✓ Means: <strong>Deliberately disregard / Overlook</strong></div>
+        <div class="faux-note">🇫🇷 "Nous ignorons si" = <em>We do not know whether</em> (not "we ignore whether")</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cat-block" id="errors" style="border-color:#801010;">
+  <div class="cat-head" style="background:#fdf0f0;" onclick="toggle(this)">
+    <span class="cat-icon">❌</span>
+    <span class="cat-title" style="color:#801010;">Common Errors — Erreurs Fréquentes à Éviter</span>
+    <div class="cat-meta">
+      <span class="cat-count" style="background:#80101033;color:#801010;">10 errors</span>
+      <span class="cat-arrow open" style="color:#801010;">▶</span>
+    </div>
+  </div>
+  <div class="cat-body open">
+    <p style="font-size:12.5px;color:var(--ink2);margin-bottom:14px;">These are the 10 most common writing errors that trigger reviewer criticism. Each shows what to avoid and the preferred alternative.</p>
+    <div class="error-grid">
+      <div class="error-card">
+        <div class="error-bad">✗ "According to our results, it can be seen that X increases."</div>
+        <div class="error-good">✓ "X increased significantly (p &lt; 0.05; Figure 1)."</div>
+        <div class="error-why">❌ Redundant and passive. State the finding directly and cite the evidence.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "We can see that / It can be observed that…"</div>
+        <div class="error-good">✓ "The data reveal that… / The results demonstrate that…"</div>
+        <div class="error-why">❌ Oral register — too informal for a scientific paper. Use active, precise verbs.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "It is obvious that / As everyone knows…"</div>
+        <div class="error-good">✓ Simply state the fact with a citation if needed.</div>
+        <div class="error-why">❌ Condescending and unjustifiable. If it were obvious, it wouldn't need saying. Reviewers dislike this strongly.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "In this paper, we will discuss the results and then we will conclude…"</div>
+        <div class="error-good">✓ "Section 3 presents the results; Section 4 discusses the implications."</div>
+        <div class="error-why">❌ Use present tense for structure descriptions; avoid "will" in the Introduction overview.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "As mentioned above / As stated previously…"</div>
+        <div class="error-good">✓ "As described in Section 2 / As reported in Table 3…"</div>
+        <div class="error-why">❌ Vague and lazy — always refer to a specific section, figure or table number.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "The results are interesting / very interesting."</div>
+        <div class="error-good">✓ "These results are noteworthy because [specific reason]." or simply state the finding.</div>
+        <div class="error-why">❌ "Interesting" adds no scientific value. Explain why it matters instead.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "We used X because it is widely used in the literature."</div>
+        <div class="error-good">✓ "[Method X] was selected because it provides [specific advantage] for [specific reason]."</div>
+        <div class="error-why">❌ Circular justification — reviewers expect methodological rationale, not popularity.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "Due to the fact that…"</div>
+        <div class="error-good">✓ "Because… / Since… / Given that…"</div>
+        <div class="error-why">❌ Unnecessarily verbose. Replace with a single-word conjunction for cleaner prose.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "In conclusion, to summarize, in a nutshell…" (within Discussion)</div>
+        <div class="error-good">✓ "Taken together, / In sum, / Collectively," (within Discussion)</div>
+        <div class="error-why">❌ "In conclusion" should be reserved strictly for the Conclusion section. Using it in Discussion is a structural error.</div>
+      </div>
+      <div class="error-card">
+        <div class="error-bad">✗ "This proves that… / This definitively proves…"</div>
+        <div class="error-good">✓ "This demonstrates… / This provides compelling evidence that… / This strongly suggests…"</div>
+        <div class="error-why">❌ Nothing is ever fully "proved" by a single study in science. Reviewers will flag this as an overclaim.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<section id="matrix">
+  <div class="sh">
+    <span class="sh-tag">Quick Reference</span>
+    <h2 class="sh-title">Usage Matrix — The Right Connector for Every Moment</h2>
+  </div>
+  <div class="matrix-wrap">
+    <table class="dt">
+      <thead><tr><th>Moment in Discussion</th><th>Function</th><th>Best Connector(s)</th><th>Avoid</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Opening</strong></td><td>State key result</td><td><em>"XRD analysis revealed…"</em> / <em>"The results demonstrate that…"</em></td><td class="avoid">"In addition" too early</td></tr>
+        <tr><td><strong>Comparison</strong></td><td>Contrast two conditions</td><td><em>"In contrast to…"</em> / <em>"Compared to…"</em> / <em>"Conversely,"</em></td><td class="avoid">"But," (informal)</td></tr>
+        <tr><td><strong>Mechanism</strong></td><td>Attribute a cause</td><td><em>"This is attributed to…"</em> / <em>"This may be explained by…"</em></td><td class="avoid">"This is because" (colloquial)</td></tr>
+        <tr><td><strong>Stages</strong></td><td>Describe steps</td><td><em>"First… Subsequently… Finally…"</em> / <em>"Upon cooling,"</em></td><td class="avoid">"And then," / "After that,"</td></tr>
+        <tr><td><strong>Addition (2nd result)</strong></td><td>Add without repeating</td><td><em>"Furthermore,"</em> / <em>"Alongside this,"</em> / <em>"Notably,"</em></td><td class="avoid"><strong>"In addition," (replace)</strong></td></tr>
+        <tr><td><strong>Validation</strong></td><td>Position vs literature</td><td><em>"This is consistent with…"</em> / <em>"In agreement with…"</em></td><td class="avoid">"As mentioned by" (vague)</td></tr>
+        <tr><td><strong>Caveat / Anomaly</strong></td><td>Limit scope</td><td><em>"It should be noted that…"</em> / <em>"This may be partly due to…"</em></td><td class="avoid">"Unfortunately," (non-scientific)</td></tr>
+        <tr><td><strong>Proof</strong></td><td>Link claim to evidence</td><td><em>"As evidenced by…"</em> / <em>"This is further supported by…"</em></td><td class="avoid">"We can see that" (too vague)</td></tr>
+        <tr><td><strong>Structure → Function</strong></td><td>Link structure to properties</td><td><em>"As a result,"</em> / <em>"Consequently,"</em> / <em>"This led to…"</em></td><td class="avoid">"So," (oral register)</td></tr>
+        <tr><td><strong>Emphasis</strong></td><td>Highlight exceptional finding</td><td><em>"Strikingly,"</em> / <em>"Of particular note,"</em></td><td class="avoid">Overusing — loses impact</td></tr>
+        <tr><td><strong>Synthesis</strong></td><td>Close a paragraph</td><td><em>"Taken together,"</em> / <em>"In light of these findings,"</em></td><td class="avoid">"To conclude," (section endings)</td></tr>
+        <tr><td><strong>Hypothesis</strong></td><td>Interpret data</td><td><em>"We hypothesize that…"</em> / <em>"One possible explanation is that…"</em></td><td class="avoid">"We believe that" (subjective)</td></tr>
+        <tr><td><strong>Reviewer reply</strong></td><td>Respond constructively</td><td><em>"As suggested by Reviewer…"</em> / <em>"We fully agree that…"</em></td><td class="avoid">"As the Reviewer rightly points out" (obsequious)</td></tr>
+        <tr><td><strong>Reporting verbs</strong></td><td>Match verb to evidence strength</td><td><em>Certain: demonstrates · Strong: shows · Moderate: suggests</em></td><td class="avoid">"proves" for single experiment</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section id="bank">
+  <div class="sh">
+    <span class="sh-tag">Ready-to-Use</span>
+    <h2 class="sh-title">Phrase Bank — Copy-Paste Templates</h2>
+  </div>
+  <div class="phrase-bank">
+    <div class="phrase-card" style="border-color:#1a4a7a;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">➕ Adding a complementary result</div>
+      <div class="phrase-text">"<strong>Furthermore,</strong> the [technique] analysis confirmed [finding], thereby reinforcing the conclusion that [main argument]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#7a1a1a;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">⚡ Contrasting two groups</div>
+      <div class="phrase-text">"<strong>In contrast to</strong> the control [group/film/sample], the treated [group/film/sample] exhibited [significantly higher/lower] [parameter], suggesting [interpretation]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#1a5530;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">🔗 Attributing a cause</div>
+      <div class="phrase-text">"The [observation] <strong>is attributed to</strong> [mechanism], which [effect on the system], consistent with [reference year]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#4a2080;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">⏱ Describing 3 stages</div>
+      <div class="phrase-text">"<strong>First,</strong> [stage 1]. <strong>Subsequently,</strong> [stage 2]. <strong>Finally,</strong> [stage 3], thereby [overall result]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#7a4a10;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">📌 Linking to literature</div>
+      <div class="phrase-text">"<strong>This is consistent with</strong> the findings of [Author et al., year], who reported [similar observation] in [analogous system]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#1a5a58;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">✅ Synthesizing results</div>
+      <div class="phrase-text">"<strong>Taken together,</strong> these results indicate that [global conclusion], with implications for [broader application/significance]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#584a10;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">⚠️ Acknowledging a limitation</div>
+      <div class="phrase-text">"<strong>It should be noted that</strong> [limitation]. <strong>Nevertheless,</strong> [finding X] remained [stable/consistent] across [conditions], supporting the overall conclusion."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#502010;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">🧪 Proposing a mechanism</div>
+      <div class="phrase-text">"<strong>We hypothesize that</strong> [proposed mechanism], possibly through [pathway/interaction], which may account for the observed [phenomenon]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#105050;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">📝 Reviewer reply — agreement</div>
+      <div class="phrase-text">"We thank the Reviewer for this insightful comment. <strong>We fully agree that</strong> [issue X] required further clarification. Accordingly, we have revised [section/figure] to include [specific addition]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#801010;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">❌ Avoiding overclaim</div>
+      <div class="phrase-text">"The present findings <strong>suggest</strong> that [interpretation], although further [studies/experiments] are needed to [confirm/elucidate] [specific aspect]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#1a3060;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">🖊 Reporting a finding (strong)</div>
+      <div class="phrase-text">"The XRD data <strong>demonstrate</strong> that [finding], as evidenced by [specific peak/feature] at [position/value]."</div>
+    </div>
+    <div class="phrase-card" style="border-color:#304010;">
+      <button class="phrase-copy-btn" onclick="copyPhrase(this)" title="Copy template">⎘ Copy</button>
+      <div class="phrase-label">📋 IMRaD — Discussion opener</div>
+      <div class="phrase-text">"The [parameter] observed in [condition] <strong>is attributed to</strong> [mechanism]. <strong>This is consistent with</strong> [Author et al., year], who reported [analogous finding] in [system]."</div>
+    </div>
+  </div>
+</section>
+</div><!-- end wrap -->
+
+<!-- ═══ TOAST ═══ -->
+<div id="toast">✓ Copied to clipboard</div>
+
+<script>
+// ── State
+let allExpanded = false;
+let currentDomain = 'all';
+
+// ── Language state
+let currentLang = 'all';
+
+// ── On load: inject bilingual translations + set cite date + protect from auto-translate
+document.addEventListener('DOMContentLoaded', () => {
+
+  // 1. Block browser auto-translation on key elements
+  document.querySelectorAll('.conn-main, .alt-chip, .phrase-text, .imrad-phrase, .rev-phrase, .faux-wrong, .faux-right, .error-bad, .error-good, .examples-wrap').forEach(el => {
+    el.setAttribute('translate', 'no');
+    el.classList.add('notranslate');
+  });
+
+  // 2. Inject bilingual translations into conn-main elements
+  document.querySelectorAll('.conn-main').forEach(el => {
+    const en = el.dataset.en || el.textContent.trim();
+    const fr = el.dataset.fr || '';
+    const es = el.dataset.es || '';
+    el.dataset.en = en;
+    let html = `<span class="en" translate="no">${en}</span>`;
+    if (fr) html += `<span class="fr-trans" translate="no" title="Traduction française">🇫🇷 ${fr}</span>`;
+    if (es) html += `<span class="es-trans" translate="no" title="Traducción española">🇪🇸 ${es}</span>`;
+    el.innerHTML = html;
+  });
+
+  // 3. Citation date
+  const d = new Date();
+  const opts = {year:'numeric',month:'long',day:'numeric'};
+  document.getElementById('citeDate').textContent = d.toLocaleDateString('en-GB', opts);
+});
+
+// ── Language toggle
+function setLang(lang) {
+  currentLang = lang;
+
+  // Update button states
+  ['All','EN','FR','ES'].forEach(l => {
+    const btn = document.getElementById('lang' + l);
+    if (btn) btn.classList.remove('active');
+  });
+  const activeId = lang === 'all' ? 'langAll' : 'lang' + lang.toUpperCase();
+  const activeBtn = document.getElementById(activeId);
+  if (activeBtn) activeBtn.classList.add('active');
+
+  // Show/hide translation spans on all conn-main elements
+  document.querySelectorAll('.conn-main').forEach(el => {
+    const enSpan = el.querySelector('.en');
+    const frSpan = el.querySelector('.fr-trans');
+    const esSpan = el.querySelector('.es-trans');
+
+    if (lang === 'all') {
+      if (enSpan) enSpan.style.display = '';
+      if (frSpan) frSpan.style.display = '';
+      if (esSpan) esSpan.style.display = '';
+    } else if (lang === 'en') {
+      if (enSpan) enSpan.style.display = 'block';
+      if (frSpan) frSpan.style.display = 'none';
+      if (esSpan) esSpan.style.display = 'none';
+    } else if (lang === 'fr') {
+      if (enSpan) enSpan.style.display = 'none';
+      if (frSpan) frSpan.style.display = 'block';
+      if (esSpan) esSpan.style.display = 'none';
+      // Show fr-trans as main style when FR mode
+      if (frSpan) {
+        frSpan.style.fontFamily = "'Playfair Display', serif";
+        frSpan.style.fontSize = '16.5px';
+        frSpan.style.fontWeight = '600';
+        frSpan.style.color = 'inherit';
+        frSpan.style.background = 'none';
+        frSpan.style.borderLeft = 'none';
+        frSpan.style.padding = '0';
+        frSpan.style.margin = '0';
+      }
+    } else if (lang === 'es') {
+      if (enSpan) enSpan.style.display = 'none';
+      if (frSpan) frSpan.style.display = 'none';
+      if (esSpan) esSpan.style.display = 'block';
+      // Show es-trans as main style when ES mode
+      if (esSpan) {
+        esSpan.style.fontFamily = "'Playfair Display', serif";
+        esSpan.style.fontSize = '16.5px';
+        esSpan.style.fontWeight = '600';
+        esSpan.style.color = 'inherit';
+        esSpan.style.background = 'none';
+        esSpan.style.borderLeft = 'none';
+        esSpan.style.padding = '0';
+        esSpan.style.margin = '0';
+      }
+    }
+  });
+
+  // Reset styles when back to ALL
+  if (lang === 'all') {
+    document.querySelectorAll('.fr-trans, .es-trans').forEach(span => {
+      span.style.fontFamily = '';
+      span.style.fontSize = '';
+      span.style.fontWeight = '';
+      span.style.color = '';
+      span.style.background = '';
+      span.style.borderLeft = '';
+      span.style.padding = '';
+      span.style.margin = '';
+    });
+  }
+
+  // Also update alt-chip tooltips visibility label
+  const langLabel = {all:'All', en:'English', fr:'Français', es:'Español'};
+  showToast('Language: ' + (langLabel[lang] || lang));
+}
+
+// ── Toggle section
+function toggle(head) {
+  const body = head.nextElementSibling;
+  const arrow = head.querySelector('.cat-arrow');
+  body.classList.toggle('open');
+  arrow.classList.toggle('open');
+}
+
+// ── Jump to section
+function jumpTo(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if (el.classList.contains('cat-block')) {
+    const body = el.querySelector('.cat-body');
+    const arrow = el.querySelector('.cat-arrow');
+    if (body && !body.classList.contains('open')) {
+      body.classList.add('open');
+      if (arrow) arrow.classList.add('open');
+    }
+  }
+}
+
+// ── Toggle all
+function toggleAll() {
+  allExpanded = !allExpanded;
+  document.querySelectorAll('.cat-body').forEach(b => b.classList.toggle('open', allExpanded));
+  document.querySelectorAll('.cat-arrow').forEach(a => a.classList.toggle('open', allExpanded));
+  document.getElementById('expandBtn').textContent = allExpanded ? '⊖ Collapse All' : '⊕ Expand All';
+}
+
+// ── Dark mode
+function toggleDark() {
+  const html = document.documentElement;
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('darkBtn').textContent = isDark ? '🌙 Dark Mode' : '☀ Light Mode';
+}
+
+// ── Domain filter
+function filterDomain(domain, pill) {
+  currentDomain = domain;
+  document.querySelectorAll('.dpill').forEach(p => {
+    p.classList.remove('active');
+    p.style.background = '';
+    p.style.color = '';
+  });
+  pill.classList.add('active');
+  if (domain !== 'all') {
+    const color = getComputedStyle(pill).color;
+    pill.style.background = color;
+    pill.style.color = 'white';
+  }
+  document.querySelectorAll('.conn-card').forEach(card => {
+    const domains = card.dataset.domains || '';
+    card.classList.toggle('hidden', domain !== 'all' && !domains.includes(domain));
+  });
+  if (domain !== 'all') {
+    document.querySelectorAll('.cat-block').forEach(block => {
+      const vis = block.querySelectorAll('.conn-card:not(.hidden)');
+      if (vis.length > 0) {
+        block.querySelector('.cat-body').classList.add('open');
+        const arrow = block.querySelector('.cat-arrow');
+        if (arrow) arrow.classList.add('open');
+      }
+    });
+  }
+}
+
+// ── Search
+function filterCards() {
+  const q = document.getElementById('searchInput').value.toLowerCase().trim();
+  let count = 0;
+  document.querySelectorAll('.conn-card').forEach(card => {
+    const domains = card.dataset.domains || '';
+    const domainOk = currentDomain === 'all' || domains.includes(currentDomain);
+    const text = (card.textContent + ' ' + (card.dataset.search || '')).toLowerCase();
+    const match = domainOk && (!q || text.includes(q));
+    card.classList.toggle('hidden', !match);
+    if (match && q) count++;
+    const enSpan = card.querySelector('.conn-main .en');
+    if (enSpan) {
+      const orig = card.querySelector('.conn-main').dataset.en || enSpan.textContent;
+      enSpan.innerHTML = q
+        ? orig.replace(new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`, 'gi'), '<mark>$1</mark>')
+        : orig;
+    }
+  });
+  if (q) {
+    document.querySelectorAll('.cat-block').forEach(block => {
+      const vis = block.querySelectorAll('.conn-card:not(.hidden)');
+      if (vis.length > 0) {
+        block.querySelector('.cat-body').classList.add('open');
+        const arrow = block.querySelector('.cat-arrow');
+        if (arrow) arrow.classList.add('open');
+      }
+    });
+  }
+  document.getElementById('resultCount').textContent = q ? `${count} result${count!==1?'s':''}` : '';
+}
+
+// ── IMRaD tabs
+function showImrad(id, tab) {
+  document.querySelectorAll('.imrad-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.imrad-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('imrad-' + id).classList.add('active');
+  tab.classList.add('active');
+}
+
+// ── Copy connector
+function copyConnector(btn, text) {
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = '✓ Copied';
+    btn.classList.add('copied');
+    showToast('✓ "' + text + '" copied to clipboard');
+    setTimeout(() => { btn.textContent = '⎘ Copy'; btn.classList.remove('copied'); }, 2000);
+  });
+}
+
+// ── Copy phrase
+function copyPhrase(btn) {
+  const text = btn.nextElementSibling.nextElementSibling.textContent;
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = '✓ Copied';
+    showToast('✓ Phrase template copied');
+    setTimeout(() => { btn.textContent = '⎘ Copy'; }, 2000);
+  });
+}
+
+// ── Copy citation
+function copyCitation() {
+  const text = document.getElementById('citeText').textContent;
+  navigator.clipboard.writeText(text).then(() => showToast('✓ Citation copied'));
+}
+
+// ── Toast
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+</script>
+
+<footer>
+  <div style="display:flex;flex-direction:column;gap:3px;">
+    <span style="color:rgba(245,200,64,0.9);font-size:13px;font-family:'Playfair Display',serif;font-weight:600;letter-spacing:1px;">klac studio</span>
+    <span style="color:rgba(245,242,236,0.65);font-size:10px;">by Cedrick Komenan · Scientific Connectors Pro</span>
+  </div>
+  <span>15 categories · 130+ expressions · EN + FR + ES · 10 domains</span>
+  <span>© All rights reserved · Ctrl+P to print/PDF · Open Educational Resource</span>
+</footer>
+
+</body>
+</html>
